@@ -122,9 +122,9 @@ final kTemplateS1 = PuzzleTemplate(
 // ─────────────────────────────────────────────────────────────────────────────
 // S-2 템플릿: 프레임형 (H 수식 2개 + V 수식 2개, 숫자 칸 8개)
 //   □ ○ □ = □
-//   =         =
+//   ○         ○   ← 세로 연산자 (위·아래 숫자 사이)
 //   □         □
-//   ○         ○
+//   =         =   ← 세로 등호 (중간 숫자와 결과 사이)
 //   □ ○ □ = □
 // ─────────────────────────────────────────────────────────────────────────────
 const kTemplateS2 = PuzzleTemplate(
@@ -133,9 +133,9 @@ const kTemplateS2 = PuzzleTemplate(
   cells: [
     GridCell(0, 0, kCellNum), GridCell(0, 1, kCellOp), GridCell(0, 2, kCellNum),
     GridCell(0, 3, kCellEq), GridCell(0, 4, kCellNum),
-    GridCell(1, 0, kCellEq), GridCell(1, 4, kCellEq),
+    GridCell(1, 0, kCellOp), GridCell(1, 4, kCellOp), // ← 연산자 (위-중간 사이)
     GridCell(2, 0, kCellNum), GridCell(2, 4, kCellNum),
-    GridCell(3, 0, kCellOp), GridCell(3, 4, kCellOp),
+    GridCell(3, 0, kCellEq), GridCell(3, 4, kCellEq), // ← 등호 (중간-결과 사이)
     GridCell(4, 0, kCellNum), GridCell(4, 1, kCellOp), GridCell(4, 2, kCellNum),
     GridCell(4, 3, kCellEq), GridCell(4, 4, kCellNum),
   ],
@@ -146,12 +146,12 @@ const kTemplateS2 = PuzzleTemplate(
     // H2: 하단 가로 수식
     TemplateEquation(
         op1: (4, 0), opCell: (4, 1), op2: (4, 2), eqCell: (4, 3), result: (4, 4)),
-    // V1: 왼쪽 세로 수식
+    // V1: 왼쪽 세로 수식 (위 ○ 중간 = 아래)
     TemplateEquation(
-        op1: (0, 0), opCell: (3, 0), op2: (2, 0), eqCell: (1, 0), result: (4, 0)),
-    // V2: 오른쪽 세로 수식
+        op1: (0, 0), opCell: (1, 0), op2: (2, 0), eqCell: (3, 0), result: (4, 0)),
+    // V2: 오른쪽 세로 수식 (위 ○ 중간 = 아래)
     TemplateEquation(
-        op1: (0, 4), opCell: (3, 4), op2: (2, 4), eqCell: (1, 4), result: (4, 4)),
+        op1: (0, 4), opCell: (1, 4), op2: (2, 4), eqCell: (3, 4), result: (4, 4)),
   ],
 );
 
@@ -165,21 +165,21 @@ const kTemplateM1 = PuzzleTemplate(
     // row 0: 상단 가로 수식
     GridCell(0, 0, kCellNum), GridCell(0, 1, kCellOp), GridCell(0, 2, kCellNum),
     GridCell(0, 3, kCellEq), GridCell(0, 4, kCellNum),
-    // row 1: 세로 수식 등호 구분선
-    GridCell(1, 0, kCellEq), GridCell(1, 2, kCellEq), GridCell(1, 4, kCellEq),
-    // row 2: 세로 수식 두 번째 피연산자
+    // row 1: 세로 연산자 (위-중간 사이)
+    GridCell(1, 0, kCellOp), GridCell(1, 2, kCellOp), GridCell(1, 4, kCellOp),
+    // row 2: 세로 두 번째 피연산자
     GridCell(2, 0, kCellNum), GridCell(2, 2, kCellNum), GridCell(2, 4, kCellNum),
-    // row 3: 세로 수식 연산자
-    GridCell(3, 0, kCellOp), GridCell(3, 2, kCellOp), GridCell(3, 4, kCellOp),
+    // row 3: 세로 등호 (중간-결과 사이)
+    GridCell(3, 0, kCellEq), GridCell(3, 2, kCellEq), GridCell(3, 4, kCellEq),
     // row 4: 중간 가로 수식 (세로 수식 결과와 교차)
     GridCell(4, 0, kCellNum), GridCell(4, 1, kCellOp), GridCell(4, 2, kCellNum),
     GridCell(4, 3, kCellEq), GridCell(4, 4, kCellNum),
-    // row 5
-    GridCell(5, 0, kCellEq), GridCell(5, 2, kCellEq), GridCell(5, 4, kCellEq),
-    // row 6
+    // row 5: 세로 연산자 (위-중간 사이)
+    GridCell(5, 0, kCellOp), GridCell(5, 2, kCellOp), GridCell(5, 4, kCellOp),
+    // row 6: 세로 두 번째 피연산자
     GridCell(6, 0, kCellNum), GridCell(6, 2, kCellNum), GridCell(6, 4, kCellNum),
-    // row 7
-    GridCell(7, 0, kCellOp), GridCell(7, 2, kCellOp), GridCell(7, 4, kCellOp),
+    // row 7: 세로 등호 (중간-결과 사이)
+    GridCell(7, 0, kCellEq), GridCell(7, 2, kCellEq), GridCell(7, 4, kCellEq),
     // row 8: 하단 가로 수식
     GridCell(8, 0, kCellNum), GridCell(8, 1, kCellOp), GridCell(8, 2, kCellNum),
     GridCell(8, 3, kCellEq), GridCell(8, 4, kCellNum),
@@ -192,19 +192,19 @@ const kTemplateM1 = PuzzleTemplate(
         op1: (4, 0), opCell: (4, 1), op2: (4, 2), eqCell: (4, 3), result: (4, 4)),
     TemplateEquation(
         op1: (8, 0), opCell: (8, 1), op2: (8, 2), eqCell: (8, 3), result: (8, 4)),
-    // 세로 수식 6개 (위 섹션 3개 + 아래 섹션 3개)
+    // 세로 수식 6개 (위 ○ 중간 = 아래)
     TemplateEquation(
-        op1: (0, 0), opCell: (3, 0), op2: (2, 0), eqCell: (1, 0), result: (4, 0)),
+        op1: (0, 0), opCell: (1, 0), op2: (2, 0), eqCell: (3, 0), result: (4, 0)),
     TemplateEquation(
-        op1: (0, 2), opCell: (3, 2), op2: (2, 2), eqCell: (1, 2), result: (4, 2)),
+        op1: (0, 2), opCell: (1, 2), op2: (2, 2), eqCell: (3, 2), result: (4, 2)),
     TemplateEquation(
-        op1: (0, 4), opCell: (3, 4), op2: (2, 4), eqCell: (1, 4), result: (4, 4)),
+        op1: (0, 4), opCell: (1, 4), op2: (2, 4), eqCell: (3, 4), result: (4, 4)),
     TemplateEquation(
-        op1: (4, 0), opCell: (7, 0), op2: (6, 0), eqCell: (5, 0), result: (8, 0)),
+        op1: (4, 0), opCell: (5, 0), op2: (6, 0), eqCell: (7, 0), result: (8, 0)),
     TemplateEquation(
-        op1: (4, 2), opCell: (7, 2), op2: (6, 2), eqCell: (5, 2), result: (8, 2)),
+        op1: (4, 2), opCell: (5, 2), op2: (6, 2), eqCell: (7, 2), result: (8, 2)),
     TemplateEquation(
-        op1: (4, 4), opCell: (7, 4), op2: (6, 4), eqCell: (5, 4), result: (8, 4)),
+        op1: (4, 4), opCell: (5, 4), op2: (6, 4), eqCell: (7, 4), result: (8, 4)),
   ],
 );
 
@@ -219,22 +219,22 @@ const kTemplateL1 = PuzzleTemplate(
     GridCell(0, 0, kCellNum), GridCell(0, 1, kCellOp), GridCell(0, 2, kCellNum),
     GridCell(0, 3, kCellEq), GridCell(0, 4, kCellNum), GridCell(0, 5, kCellOp),
     GridCell(0, 6, kCellNum), GridCell(0, 7, kCellEq), GridCell(0, 8, kCellNum),
-    // row 1
-    GridCell(1, 0, kCellEq), GridCell(1, 4, kCellEq), GridCell(1, 8, kCellEq),
+    // row 1: 세로 연산자 (위-중간 사이)
+    GridCell(1, 0, kCellOp), GridCell(1, 4, kCellOp), GridCell(1, 8, kCellOp),
     // row 2
     GridCell(2, 0, kCellNum), GridCell(2, 4, kCellNum), GridCell(2, 8, kCellNum),
-    // row 3
-    GridCell(3, 0, kCellOp), GridCell(3, 4, kCellOp), GridCell(3, 8, kCellOp),
+    // row 3: 세로 등호 (중간-결과 사이)
+    GridCell(3, 0, kCellEq), GridCell(3, 4, kCellEq), GridCell(3, 8, kCellEq),
     // row 4: 중간 가로 수식 (좌·우 두 구간)
     GridCell(4, 0, kCellNum), GridCell(4, 1, kCellOp), GridCell(4, 2, kCellNum),
     GridCell(4, 3, kCellEq), GridCell(4, 4, kCellNum), GridCell(4, 5, kCellOp),
     GridCell(4, 6, kCellNum), GridCell(4, 7, kCellEq), GridCell(4, 8, kCellNum),
-    // row 5
-    GridCell(5, 0, kCellEq), GridCell(5, 4, kCellEq), GridCell(5, 8, kCellEq),
+    // row 5: 세로 연산자 (위-중간 사이)
+    GridCell(5, 0, kCellOp), GridCell(5, 4, kCellOp), GridCell(5, 8, kCellOp),
     // row 6
     GridCell(6, 0, kCellNum), GridCell(6, 4, kCellNum), GridCell(6, 8, kCellNum),
-    // row 7
-    GridCell(7, 0, kCellOp), GridCell(7, 4, kCellOp), GridCell(7, 8, kCellOp),
+    // row 7: 세로 등호 (중간-결과 사이)
+    GridCell(7, 0, kCellEq), GridCell(7, 4, kCellEq), GridCell(7, 8, kCellEq),
     // row 8: 하단 가로 수식 (좌·우 두 구간)
     GridCell(8, 0, kCellNum), GridCell(8, 1, kCellOp), GridCell(8, 2, kCellNum),
     GridCell(8, 3, kCellEq), GridCell(8, 4, kCellNum), GridCell(8, 5, kCellOp),
@@ -254,19 +254,19 @@ const kTemplateL1 = PuzzleTemplate(
         op1: (8, 0), opCell: (8, 1), op2: (8, 2), eqCell: (8, 3), result: (8, 4)),
     TemplateEquation(
         op1: (8, 4), opCell: (8, 5), op2: (8, 6), eqCell: (8, 7), result: (8, 8)),
-    // 세로 수식 6개 (col 0, 4, 8에서 각 2개)
+    // 세로 수식 6개 (위 ○ 중간 = 아래)
     TemplateEquation(
-        op1: (0, 0), opCell: (3, 0), op2: (2, 0), eqCell: (1, 0), result: (4, 0)),
+        op1: (0, 0), opCell: (1, 0), op2: (2, 0), eqCell: (3, 0), result: (4, 0)),
     TemplateEquation(
-        op1: (0, 4), opCell: (3, 4), op2: (2, 4), eqCell: (1, 4), result: (4, 4)),
+        op1: (0, 4), opCell: (1, 4), op2: (2, 4), eqCell: (3, 4), result: (4, 4)),
     TemplateEquation(
-        op1: (0, 8), opCell: (3, 8), op2: (2, 8), eqCell: (1, 8), result: (4, 8)),
+        op1: (0, 8), opCell: (1, 8), op2: (2, 8), eqCell: (3, 8), result: (4, 8)),
     TemplateEquation(
-        op1: (4, 0), opCell: (7, 0), op2: (6, 0), eqCell: (5, 0), result: (8, 0)),
+        op1: (4, 0), opCell: (5, 0), op2: (6, 0), eqCell: (7, 0), result: (8, 0)),
     TemplateEquation(
-        op1: (4, 4), opCell: (7, 4), op2: (6, 4), eqCell: (5, 4), result: (8, 4)),
+        op1: (4, 4), opCell: (5, 4), op2: (6, 4), eqCell: (7, 4), result: (8, 4)),
     TemplateEquation(
-        op1: (4, 8), opCell: (7, 8), op2: (6, 8), eqCell: (5, 8), result: (8, 8)),
+        op1: (4, 8), opCell: (5, 8), op2: (6, 8), eqCell: (7, 8), result: (8, 8)),
   ],
 );
 

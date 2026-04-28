@@ -56,10 +56,17 @@ class GameController extends GetxController {
     final grid = PuzzleGenerator().generate(template, config);
     if (grid == null) return; // 생성 실패 (매우 드문 경우)
 
+    // 뱅크 초기값: 모든 빈칸의 정답값을 정렬한 목록
+    final initialBank = grid.blankCells
+        .map((k) => grid.numberValues[k]!)
+        .toList()
+      ..sort();
+
     state.value = PuzzleState(
       grid: grid,
       userInputs: {},
       inputHistory: [],
+      remainingBankValues: initialBank,
     );
 
     _startTimer();
@@ -129,10 +136,11 @@ class GameController extends GetxController {
     // 이미 채워진 빈칸이면 Back으로 지워야 재입력 가능
     if (s.userInputs.containsKey(selected)) return;
 
-    // 해당 값이 뱅크에 있는지 확인 (뱅크는 미입력 빈칸의 정답값 목록)
-    final hasInBank = s.grid.blankCells.any((k) =>
-        !s.userInputs.containsKey(k) && s.grid.numberValues[k] == value);
-    if (!hasInBank) return;
+    // 뱅크에 해당 값이 남아있는지 확인 (입력된 값과 canonical 값 무관하게 뱅크 소비)
+    if (!s.remainingBankValues.contains(value)) return;
+
+    // 뱅크에서 해당 값 1개 제거
+    final newBank = List<int>.from(s.remainingBankValues)..remove(value);
 
     final newInputs = Map<String, int>.from(s.userInputs)..[selected] = value;
     final newHistory = [...s.inputHistory, selected];
@@ -140,6 +148,7 @@ class GameController extends GetxController {
     var newState = s.copyWith(
       userInputs: newInputs,
       inputHistory: newHistory,
+      remainingBankValues: newBank,
       clearSelectedBlank: true,
     );
 
@@ -169,12 +178,17 @@ class GameController extends GetxController {
     if (s == null || s.inputHistory.isEmpty || s.isComplete) return;
 
     final lastKey = s.inputHistory.last;
+    final restoredValue = s.userInputs[lastKey]!; // 뱅크에 돌려줄 값
+
     final newInputs = Map<String, int>.from(s.userInputs)..remove(lastKey);
     final newHistory = s.inputHistory.sublist(0, s.inputHistory.length - 1);
+    // 사용자가 입력했던 값을 뱅크에 복원 (정렬 유지)
+    final newBank = [...s.remainingBankValues, restoredValue]..sort();
 
     state.value = s.copyWith(
       userInputs: newInputs,
       inputHistory: newHistory,
+      remainingBankValues: newBank,
     );
   }
 
@@ -190,7 +204,10 @@ class GameController extends GetxController {
     if (unfilled.isEmpty) return;
 
     final targetKey = unfilled.first;
-    final hintValue = s.grid.numberValues[targetKey]!;
+    final hintValue = s.grid.numberValues[targetKey]!; // 힌트는 항상 canonical 정답 사용
+
+    // 뱅크에서 힌트 값 제거
+    final newBank = List<int>.from(s.remainingBankValues)..remove(hintValue);
 
     final newInputs = Map<String, int>.from(s.userInputs)..[targetKey] = hintValue;
     final newHistory = [...s.inputHistory, targetKey];
@@ -198,6 +215,7 @@ class GameController extends GetxController {
     var newState = s.copyWith(
       userInputs: newInputs,
       inputHistory: newHistory,
+      remainingBankValues: newBank,
       hintUsed: true,
       clearSelectedBlank: true,
     );

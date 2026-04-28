@@ -14,6 +14,7 @@ class PuzzleState {
     required this.userInputs,
     this.selectedBlankKey,
     required this.inputHistory,
+    required this.remainingBankValues,
     this.hintUsed = false,
     this.elapsedSeconds = 0,
     this.timerStopped = false,
@@ -24,6 +25,11 @@ class PuzzleState {
   final Map<String, int> userInputs;
   final String? selectedBlankKey;
   final List<String> inputHistory;
+
+  /// 뱅크에 남아있는 숫자 목록 (레벨 시작 시 모든 빈칸의 정답값으로 초기화, 정렬됨)
+  /// 사용자가 숫자를 입력하면 해당 값을 이 목록에서 제거하고, Back 시 복원합니다.
+  final List<int> remainingBankValues;
+
   final bool hintUsed;
   final int elapsedSeconds;
   final bool timerStopped;
@@ -36,14 +42,8 @@ class PuzzleState {
     return '${m.toString().padLeft(2, '0')}:${s.toString().padLeft(2, '0')}';
   }
 
-  List<int> get bankValues {
-    final vals = grid.blankCells
-        .where((k) => !userInputs.containsKey(k))
-        .map((k) => grid.numberValues[k]!)
-        .toList()
-      ..sort();
-    return vals;
-  }
+  /// 현재 뱅크에 남아있는 숫자 목록 (사용자가 입력한 순서대로 소비됨)
+  List<int> get bankValues => List.unmodifiable(remainingBankValues);
 
   BlankCellStatus getBlankStatus(String cellKey) {
     if (!grid.blankCells.contains(cellKey)) return BlankCellStatus.empty;
@@ -117,6 +117,7 @@ class PuzzleState {
     String? selectedBlankKey,
     bool clearSelectedBlank = false,
     List<String>? inputHistory,
+    List<int>? remainingBankValues,
     bool? hintUsed,
     int? elapsedSeconds,
     bool? timerStopped,
@@ -127,6 +128,7 @@ class PuzzleState {
       userInputs: userInputs ?? this.userInputs,
       selectedBlankKey: clearSelectedBlank ? null : (selectedBlankKey ?? this.selectedBlankKey),
       inputHistory: inputHistory ?? this.inputHistory,
+      remainingBankValues: remainingBankValues ?? this.remainingBankValues,
       hintUsed: hintUsed ?? this.hintUsed,
       elapsedSeconds: elapsedSeconds ?? this.elapsedSeconds,
       timerStopped: timerStopped ?? this.timerStopped,
