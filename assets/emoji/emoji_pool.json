@@ -1,0 +1,7273 @@
+{
+  "source": {
+    "file": "tool/unicode/emoji-test.txt",
+    "unicode_emoji_version": "16.0"
+  },
+  "filters": {
+    "groups": [
+      "Activity",
+      "Objects",
+      "Symbols",
+      "Travel & Places"
+    ],
+    "status": "fully-qualified",
+    "exclude_zwj_gender_or_skin_tone": true
+  },
+  "count": 706,
+  "items": [
+    {
+      "emoji": "🌍",
+      "name": "globe showing Europe-Africa",
+      "alias": "globe_showing_europe_africa",
+      "group": "Travel & Places",
+      "subgroup": "place-map",
+      "codepoints": [
+        "1F30D"
+      ]
+    },
+    {
+      "emoji": "🌎",
+      "name": "globe showing Americas",
+      "alias": "globe_showing_americas",
+      "group": "Travel & Places",
+      "subgroup": "place-map",
+      "codepoints": [
+        "1F30E"
+      ]
+    },
+    {
+      "emoji": "🌏",
+      "name": "globe showing Asia-Australia",
+      "alias": "globe_showing_asia_australia",
+      "group": "Travel & Places",
+      "subgroup": "place-map",
+      "codepoints": [
+        "1F30F"
+      ]
+    },
+    {
+      "emoji": "🌐",
+      "name": "globe with meridians",
+      "alias": "globe_with_meridians",
+      "group": "Travel & Places",
+      "subgroup": "place-map",
+      "codepoints": [
+        "1F310"
+      ]
+    },
+    {
+      "emoji": "🗺️",
+      "name": "world map",
+      "alias": "world_map",
+      "group": "Travel & Places",
+      "subgroup": "place-map",
+      "codepoints": [
+        "1F5FA",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🗾",
+      "name": "map of Japan",
+      "alias": "map_of_japan",
+      "group": "Travel & Places",
+      "subgroup": "place-map",
+      "codepoints": [
+        "1F5FE"
+      ]
+    },
+    {
+      "emoji": "🧭",
+      "name": "compass",
+      "alias": "compass",
+      "group": "Travel & Places",
+      "subgroup": "place-map",
+      "codepoints": [
+        "1F9ED"
+      ]
+    },
+    {
+      "emoji": "🏔️",
+      "name": "snow-capped mountain",
+      "alias": "snow_capped_mountain",
+      "group": "Travel & Places",
+      "subgroup": "place-geographic",
+      "codepoints": [
+        "1F3D4",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "⛰️",
+      "name": "mountain",
+      "alias": "mountain",
+      "group": "Travel & Places",
+      "subgroup": "place-geographic",
+      "codepoints": [
+        "26F0",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🌋",
+      "name": "volcano",
+      "alias": "volcano",
+      "group": "Travel & Places",
+      "subgroup": "place-geographic",
+      "codepoints": [
+        "1F30B"
+      ]
+    },
+    {
+      "emoji": "🗻",
+      "name": "mount fuji",
+      "alias": "mount_fuji",
+      "group": "Travel & Places",
+      "subgroup": "place-geographic",
+      "codepoints": [
+        "1F5FB"
+      ]
+    },
+    {
+      "emoji": "🏕️",
+      "name": "camping",
+      "alias": "camping",
+      "group": "Travel & Places",
+      "subgroup": "place-geographic",
+      "codepoints": [
+        "1F3D5",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🏖️",
+      "name": "beach with umbrella",
+      "alias": "beach_with_umbrella",
+      "group": "Travel & Places",
+      "subgroup": "place-geographic",
+      "codepoints": [
+        "1F3D6",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🏜️",
+      "name": "desert",
+      "alias": "desert",
+      "group": "Travel & Places",
+      "subgroup": "place-geographic",
+      "codepoints": [
+        "1F3DC",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🏝️",
+      "name": "desert island",
+      "alias": "desert_island",
+      "group": "Travel & Places",
+      "subgroup": "place-geographic",
+      "codepoints": [
+        "1F3DD",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🏞️",
+      "name": "national park",
+      "alias": "national_park",
+      "group": "Travel & Places",
+      "subgroup": "place-geographic",
+      "codepoints": [
+        "1F3DE",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🏟️",
+      "name": "stadium",
+      "alias": "stadium",
+      "group": "Travel & Places",
+      "subgroup": "place-building",
+      "codepoints": [
+        "1F3DF",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🏛️",
+      "name": "classical building",
+      "alias": "classical_building",
+      "group": "Travel & Places",
+      "subgroup": "place-building",
+      "codepoints": [
+        "1F3DB",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🏗️",
+      "name": "building construction",
+      "alias": "building_construction",
+      "group": "Travel & Places",
+      "subgroup": "place-building",
+      "codepoints": [
+        "1F3D7",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🧱",
+      "name": "brick",
+      "alias": "brick",
+      "group": "Travel & Places",
+      "subgroup": "place-building",
+      "codepoints": [
+        "1F9F1"
+      ]
+    },
+    {
+      "emoji": "🪨",
+      "name": "rock",
+      "alias": "rock",
+      "group": "Travel & Places",
+      "subgroup": "place-building",
+      "codepoints": [
+        "1FAA8"
+      ]
+    },
+    {
+      "emoji": "🪵",
+      "name": "wood",
+      "alias": "wood",
+      "group": "Travel & Places",
+      "subgroup": "place-building",
+      "codepoints": [
+        "1FAB5"
+      ]
+    },
+    {
+      "emoji": "🛖",
+      "name": "hut",
+      "alias": "hut",
+      "group": "Travel & Places",
+      "subgroup": "place-building",
+      "codepoints": [
+        "1F6D6"
+      ]
+    },
+    {
+      "emoji": "🏘️",
+      "name": "houses",
+      "alias": "houses",
+      "group": "Travel & Places",
+      "subgroup": "place-building",
+      "codepoints": [
+        "1F3D8",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🏚️",
+      "name": "derelict house",
+      "alias": "derelict_house",
+      "group": "Travel & Places",
+      "subgroup": "place-building",
+      "codepoints": [
+        "1F3DA",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🏠",
+      "name": "house",
+      "alias": "house",
+      "group": "Travel & Places",
+      "subgroup": "place-building",
+      "codepoints": [
+        "1F3E0"
+      ]
+    },
+    {
+      "emoji": "🏡",
+      "name": "house with garden",
+      "alias": "house_with_garden",
+      "group": "Travel & Places",
+      "subgroup": "place-building",
+      "codepoints": [
+        "1F3E1"
+      ]
+    },
+    {
+      "emoji": "🏢",
+      "name": "office building",
+      "alias": "office_building",
+      "group": "Travel & Places",
+      "subgroup": "place-building",
+      "codepoints": [
+        "1F3E2"
+      ]
+    },
+    {
+      "emoji": "🏣",
+      "name": "Japanese post office",
+      "alias": "japanese_post_office",
+      "group": "Travel & Places",
+      "subgroup": "place-building",
+      "codepoints": [
+        "1F3E3"
+      ]
+    },
+    {
+      "emoji": "🏤",
+      "name": "post office",
+      "alias": "post_office",
+      "group": "Travel & Places",
+      "subgroup": "place-building",
+      "codepoints": [
+        "1F3E4"
+      ]
+    },
+    {
+      "emoji": "🏥",
+      "name": "hospital",
+      "alias": "hospital",
+      "group": "Travel & Places",
+      "subgroup": "place-building",
+      "codepoints": [
+        "1F3E5"
+      ]
+    },
+    {
+      "emoji": "🏦",
+      "name": "bank",
+      "alias": "bank",
+      "group": "Travel & Places",
+      "subgroup": "place-building",
+      "codepoints": [
+        "1F3E6"
+      ]
+    },
+    {
+      "emoji": "🏨",
+      "name": "hotel",
+      "alias": "hotel",
+      "group": "Travel & Places",
+      "subgroup": "place-building",
+      "codepoints": [
+        "1F3E8"
+      ]
+    },
+    {
+      "emoji": "🏩",
+      "name": "love hotel",
+      "alias": "love_hotel",
+      "group": "Travel & Places",
+      "subgroup": "place-building",
+      "codepoints": [
+        "1F3E9"
+      ]
+    },
+    {
+      "emoji": "🏪",
+      "name": "convenience store",
+      "alias": "convenience_store",
+      "group": "Travel & Places",
+      "subgroup": "place-building",
+      "codepoints": [
+        "1F3EA"
+      ]
+    },
+    {
+      "emoji": "🏫",
+      "name": "school",
+      "alias": "school",
+      "group": "Travel & Places",
+      "subgroup": "place-building",
+      "codepoints": [
+        "1F3EB"
+      ]
+    },
+    {
+      "emoji": "🏬",
+      "name": "department store",
+      "alias": "department_store",
+      "group": "Travel & Places",
+      "subgroup": "place-building",
+      "codepoints": [
+        "1F3EC"
+      ]
+    },
+    {
+      "emoji": "🏭",
+      "name": "factory",
+      "alias": "factory",
+      "group": "Travel & Places",
+      "subgroup": "place-building",
+      "codepoints": [
+        "1F3ED"
+      ]
+    },
+    {
+      "emoji": "🏯",
+      "name": "Japanese castle",
+      "alias": "japanese_castle",
+      "group": "Travel & Places",
+      "subgroup": "place-building",
+      "codepoints": [
+        "1F3EF"
+      ]
+    },
+    {
+      "emoji": "🏰",
+      "name": "castle",
+      "alias": "castle",
+      "group": "Travel & Places",
+      "subgroup": "place-building",
+      "codepoints": [
+        "1F3F0"
+      ]
+    },
+    {
+      "emoji": "💒",
+      "name": "wedding",
+      "alias": "wedding",
+      "group": "Travel & Places",
+      "subgroup": "place-building",
+      "codepoints": [
+        "1F492"
+      ]
+    },
+    {
+      "emoji": "🗼",
+      "name": "Tokyo tower",
+      "alias": "tokyo_tower",
+      "group": "Travel & Places",
+      "subgroup": "place-building",
+      "codepoints": [
+        "1F5FC"
+      ]
+    },
+    {
+      "emoji": "🗽",
+      "name": "Statue of Liberty",
+      "alias": "statue_of_liberty",
+      "group": "Travel & Places",
+      "subgroup": "place-building",
+      "codepoints": [
+        "1F5FD"
+      ]
+    },
+    {
+      "emoji": "⛪",
+      "name": "church",
+      "alias": "church",
+      "group": "Travel & Places",
+      "subgroup": "place-religious",
+      "codepoints": [
+        "26EA"
+      ]
+    },
+    {
+      "emoji": "🕌",
+      "name": "mosque",
+      "alias": "mosque",
+      "group": "Travel & Places",
+      "subgroup": "place-religious",
+      "codepoints": [
+        "1F54C"
+      ]
+    },
+    {
+      "emoji": "🛕",
+      "name": "hindu temple",
+      "alias": "hindu_temple",
+      "group": "Travel & Places",
+      "subgroup": "place-religious",
+      "codepoints": [
+        "1F6D5"
+      ]
+    },
+    {
+      "emoji": "🕍",
+      "name": "synagogue",
+      "alias": "synagogue",
+      "group": "Travel & Places",
+      "subgroup": "place-religious",
+      "codepoints": [
+        "1F54D"
+      ]
+    },
+    {
+      "emoji": "⛩️",
+      "name": "shinto shrine",
+      "alias": "shinto_shrine",
+      "group": "Travel & Places",
+      "subgroup": "place-religious",
+      "codepoints": [
+        "26E9",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🕋",
+      "name": "kaaba",
+      "alias": "kaaba",
+      "group": "Travel & Places",
+      "subgroup": "place-religious",
+      "codepoints": [
+        "1F54B"
+      ]
+    },
+    {
+      "emoji": "⛲",
+      "name": "fountain",
+      "alias": "fountain",
+      "group": "Travel & Places",
+      "subgroup": "place-other",
+      "codepoints": [
+        "26F2"
+      ]
+    },
+    {
+      "emoji": "⛺",
+      "name": "tent",
+      "alias": "tent",
+      "group": "Travel & Places",
+      "subgroup": "place-other",
+      "codepoints": [
+        "26FA"
+      ]
+    },
+    {
+      "emoji": "🌁",
+      "name": "foggy",
+      "alias": "foggy",
+      "group": "Travel & Places",
+      "subgroup": "place-other",
+      "codepoints": [
+        "1F301"
+      ]
+    },
+    {
+      "emoji": "🌃",
+      "name": "night with stars",
+      "alias": "night_with_stars",
+      "group": "Travel & Places",
+      "subgroup": "place-other",
+      "codepoints": [
+        "1F303"
+      ]
+    },
+    {
+      "emoji": "🏙️",
+      "name": "cityscape",
+      "alias": "cityscape",
+      "group": "Travel & Places",
+      "subgroup": "place-other",
+      "codepoints": [
+        "1F3D9",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🌄",
+      "name": "sunrise over mountains",
+      "alias": "sunrise_over_mountains",
+      "group": "Travel & Places",
+      "subgroup": "place-other",
+      "codepoints": [
+        "1F304"
+      ]
+    },
+    {
+      "emoji": "🌅",
+      "name": "sunrise",
+      "alias": "sunrise",
+      "group": "Travel & Places",
+      "subgroup": "place-other",
+      "codepoints": [
+        "1F305"
+      ]
+    },
+    {
+      "emoji": "🌆",
+      "name": "cityscape at dusk",
+      "alias": "cityscape_at_dusk",
+      "group": "Travel & Places",
+      "subgroup": "place-other",
+      "codepoints": [
+        "1F306"
+      ]
+    },
+    {
+      "emoji": "🌇",
+      "name": "sunset",
+      "alias": "sunset",
+      "group": "Travel & Places",
+      "subgroup": "place-other",
+      "codepoints": [
+        "1F307"
+      ]
+    },
+    {
+      "emoji": "🌉",
+      "name": "bridge at night",
+      "alias": "bridge_at_night",
+      "group": "Travel & Places",
+      "subgroup": "place-other",
+      "codepoints": [
+        "1F309"
+      ]
+    },
+    {
+      "emoji": "♨️",
+      "name": "hot springs",
+      "alias": "hot_springs",
+      "group": "Travel & Places",
+      "subgroup": "place-other",
+      "codepoints": [
+        "2668",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🎠",
+      "name": "carousel horse",
+      "alias": "carousel_horse",
+      "group": "Travel & Places",
+      "subgroup": "place-other",
+      "codepoints": [
+        "1F3A0"
+      ]
+    },
+    {
+      "emoji": "🛝",
+      "name": "playground slide",
+      "alias": "playground_slide",
+      "group": "Travel & Places",
+      "subgroup": "place-other",
+      "codepoints": [
+        "1F6DD"
+      ]
+    },
+    {
+      "emoji": "🎡",
+      "name": "ferris wheel",
+      "alias": "ferris_wheel",
+      "group": "Travel & Places",
+      "subgroup": "place-other",
+      "codepoints": [
+        "1F3A1"
+      ]
+    },
+    {
+      "emoji": "🎢",
+      "name": "roller coaster",
+      "alias": "roller_coaster",
+      "group": "Travel & Places",
+      "subgroup": "place-other",
+      "codepoints": [
+        "1F3A2"
+      ]
+    },
+    {
+      "emoji": "💈",
+      "name": "barber pole",
+      "alias": "barber_pole",
+      "group": "Travel & Places",
+      "subgroup": "place-other",
+      "codepoints": [
+        "1F488"
+      ]
+    },
+    {
+      "emoji": "🎪",
+      "name": "circus tent",
+      "alias": "circus_tent",
+      "group": "Travel & Places",
+      "subgroup": "place-other",
+      "codepoints": [
+        "1F3AA"
+      ]
+    },
+    {
+      "emoji": "🚂",
+      "name": "locomotive",
+      "alias": "locomotive",
+      "group": "Travel & Places",
+      "subgroup": "transport-ground",
+      "codepoints": [
+        "1F682"
+      ]
+    },
+    {
+      "emoji": "🚃",
+      "name": "railway car",
+      "alias": "railway_car",
+      "group": "Travel & Places",
+      "subgroup": "transport-ground",
+      "codepoints": [
+        "1F683"
+      ]
+    },
+    {
+      "emoji": "🚄",
+      "name": "high-speed train",
+      "alias": "high_speed_train",
+      "group": "Travel & Places",
+      "subgroup": "transport-ground",
+      "codepoints": [
+        "1F684"
+      ]
+    },
+    {
+      "emoji": "🚅",
+      "name": "bullet train",
+      "alias": "bullet_train",
+      "group": "Travel & Places",
+      "subgroup": "transport-ground",
+      "codepoints": [
+        "1F685"
+      ]
+    },
+    {
+      "emoji": "🚆",
+      "name": "train",
+      "alias": "train",
+      "group": "Travel & Places",
+      "subgroup": "transport-ground",
+      "codepoints": [
+        "1F686"
+      ]
+    },
+    {
+      "emoji": "🚇",
+      "name": "metro",
+      "alias": "metro",
+      "group": "Travel & Places",
+      "subgroup": "transport-ground",
+      "codepoints": [
+        "1F687"
+      ]
+    },
+    {
+      "emoji": "🚈",
+      "name": "light rail",
+      "alias": "light_rail",
+      "group": "Travel & Places",
+      "subgroup": "transport-ground",
+      "codepoints": [
+        "1F688"
+      ]
+    },
+    {
+      "emoji": "🚉",
+      "name": "station",
+      "alias": "station",
+      "group": "Travel & Places",
+      "subgroup": "transport-ground",
+      "codepoints": [
+        "1F689"
+      ]
+    },
+    {
+      "emoji": "🚊",
+      "name": "tram",
+      "alias": "tram",
+      "group": "Travel & Places",
+      "subgroup": "transport-ground",
+      "codepoints": [
+        "1F68A"
+      ]
+    },
+    {
+      "emoji": "🚝",
+      "name": "monorail",
+      "alias": "monorail",
+      "group": "Travel & Places",
+      "subgroup": "transport-ground",
+      "codepoints": [
+        "1F69D"
+      ]
+    },
+    {
+      "emoji": "🚞",
+      "name": "mountain railway",
+      "alias": "mountain_railway",
+      "group": "Travel & Places",
+      "subgroup": "transport-ground",
+      "codepoints": [
+        "1F69E"
+      ]
+    },
+    {
+      "emoji": "🚋",
+      "name": "tram car",
+      "alias": "tram_car",
+      "group": "Travel & Places",
+      "subgroup": "transport-ground",
+      "codepoints": [
+        "1F68B"
+      ]
+    },
+    {
+      "emoji": "🚌",
+      "name": "bus",
+      "alias": "bus",
+      "group": "Travel & Places",
+      "subgroup": "transport-ground",
+      "codepoints": [
+        "1F68C"
+      ]
+    },
+    {
+      "emoji": "🚍",
+      "name": "oncoming bus",
+      "alias": "oncoming_bus",
+      "group": "Travel & Places",
+      "subgroup": "transport-ground",
+      "codepoints": [
+        "1F68D"
+      ]
+    },
+    {
+      "emoji": "🚎",
+      "name": "trolleybus",
+      "alias": "trolleybus",
+      "group": "Travel & Places",
+      "subgroup": "transport-ground",
+      "codepoints": [
+        "1F68E"
+      ]
+    },
+    {
+      "emoji": "🚐",
+      "name": "minibus",
+      "alias": "minibus",
+      "group": "Travel & Places",
+      "subgroup": "transport-ground",
+      "codepoints": [
+        "1F690"
+      ]
+    },
+    {
+      "emoji": "🚑",
+      "name": "ambulance",
+      "alias": "ambulance",
+      "group": "Travel & Places",
+      "subgroup": "transport-ground",
+      "codepoints": [
+        "1F691"
+      ]
+    },
+    {
+      "emoji": "🚒",
+      "name": "fire engine",
+      "alias": "fire_engine",
+      "group": "Travel & Places",
+      "subgroup": "transport-ground",
+      "codepoints": [
+        "1F692"
+      ]
+    },
+    {
+      "emoji": "🚓",
+      "name": "police car",
+      "alias": "police_car",
+      "group": "Travel & Places",
+      "subgroup": "transport-ground",
+      "codepoints": [
+        "1F693"
+      ]
+    },
+    {
+      "emoji": "🚔",
+      "name": "oncoming police car",
+      "alias": "oncoming_police_car",
+      "group": "Travel & Places",
+      "subgroup": "transport-ground",
+      "codepoints": [
+        "1F694"
+      ]
+    },
+    {
+      "emoji": "🚕",
+      "name": "taxi",
+      "alias": "taxi",
+      "group": "Travel & Places",
+      "subgroup": "transport-ground",
+      "codepoints": [
+        "1F695"
+      ]
+    },
+    {
+      "emoji": "🚖",
+      "name": "oncoming taxi",
+      "alias": "oncoming_taxi",
+      "group": "Travel & Places",
+      "subgroup": "transport-ground",
+      "codepoints": [
+        "1F696"
+      ]
+    },
+    {
+      "emoji": "🚗",
+      "name": "automobile",
+      "alias": "automobile",
+      "group": "Travel & Places",
+      "subgroup": "transport-ground",
+      "codepoints": [
+        "1F697"
+      ]
+    },
+    {
+      "emoji": "🚘",
+      "name": "oncoming automobile",
+      "alias": "oncoming_automobile",
+      "group": "Travel & Places",
+      "subgroup": "transport-ground",
+      "codepoints": [
+        "1F698"
+      ]
+    },
+    {
+      "emoji": "🚙",
+      "name": "sport utility vehicle",
+      "alias": "sport_utility_vehicle",
+      "group": "Travel & Places",
+      "subgroup": "transport-ground",
+      "codepoints": [
+        "1F699"
+      ]
+    },
+    {
+      "emoji": "🛻",
+      "name": "pickup truck",
+      "alias": "pickup_truck",
+      "group": "Travel & Places",
+      "subgroup": "transport-ground",
+      "codepoints": [
+        "1F6FB"
+      ]
+    },
+    {
+      "emoji": "🚚",
+      "name": "delivery truck",
+      "alias": "delivery_truck",
+      "group": "Travel & Places",
+      "subgroup": "transport-ground",
+      "codepoints": [
+        "1F69A"
+      ]
+    },
+    {
+      "emoji": "🚛",
+      "name": "articulated lorry",
+      "alias": "articulated_lorry",
+      "group": "Travel & Places",
+      "subgroup": "transport-ground",
+      "codepoints": [
+        "1F69B"
+      ]
+    },
+    {
+      "emoji": "🚜",
+      "name": "tractor",
+      "alias": "tractor",
+      "group": "Travel & Places",
+      "subgroup": "transport-ground",
+      "codepoints": [
+        "1F69C"
+      ]
+    },
+    {
+      "emoji": "🏎️",
+      "name": "racing car",
+      "alias": "racing_car",
+      "group": "Travel & Places",
+      "subgroup": "transport-ground",
+      "codepoints": [
+        "1F3CE",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🏍️",
+      "name": "motorcycle",
+      "alias": "motorcycle",
+      "group": "Travel & Places",
+      "subgroup": "transport-ground",
+      "codepoints": [
+        "1F3CD",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🛵",
+      "name": "motor scooter",
+      "alias": "motor_scooter",
+      "group": "Travel & Places",
+      "subgroup": "transport-ground",
+      "codepoints": [
+        "1F6F5"
+      ]
+    },
+    {
+      "emoji": "🦽",
+      "name": "manual wheelchair",
+      "alias": "manual_wheelchair",
+      "group": "Travel & Places",
+      "subgroup": "transport-ground",
+      "codepoints": [
+        "1F9BD"
+      ]
+    },
+    {
+      "emoji": "🦼",
+      "name": "motorized wheelchair",
+      "alias": "motorized_wheelchair",
+      "group": "Travel & Places",
+      "subgroup": "transport-ground",
+      "codepoints": [
+        "1F9BC"
+      ]
+    },
+    {
+      "emoji": "🛺",
+      "name": "auto rickshaw",
+      "alias": "auto_rickshaw",
+      "group": "Travel & Places",
+      "subgroup": "transport-ground",
+      "codepoints": [
+        "1F6FA"
+      ]
+    },
+    {
+      "emoji": "🚲",
+      "name": "bicycle",
+      "alias": "bicycle",
+      "group": "Travel & Places",
+      "subgroup": "transport-ground",
+      "codepoints": [
+        "1F6B2"
+      ]
+    },
+    {
+      "emoji": "🛴",
+      "name": "kick scooter",
+      "alias": "kick_scooter",
+      "group": "Travel & Places",
+      "subgroup": "transport-ground",
+      "codepoints": [
+        "1F6F4"
+      ]
+    },
+    {
+      "emoji": "🛹",
+      "name": "skateboard",
+      "alias": "skateboard",
+      "group": "Travel & Places",
+      "subgroup": "transport-ground",
+      "codepoints": [
+        "1F6F9"
+      ]
+    },
+    {
+      "emoji": "🛼",
+      "name": "roller skate",
+      "alias": "roller_skate",
+      "group": "Travel & Places",
+      "subgroup": "transport-ground",
+      "codepoints": [
+        "1F6FC"
+      ]
+    },
+    {
+      "emoji": "🚏",
+      "name": "bus stop",
+      "alias": "bus_stop",
+      "group": "Travel & Places",
+      "subgroup": "transport-ground",
+      "codepoints": [
+        "1F68F"
+      ]
+    },
+    {
+      "emoji": "🛣️",
+      "name": "motorway",
+      "alias": "motorway",
+      "group": "Travel & Places",
+      "subgroup": "transport-ground",
+      "codepoints": [
+        "1F6E3",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🛤️",
+      "name": "railway track",
+      "alias": "railway_track",
+      "group": "Travel & Places",
+      "subgroup": "transport-ground",
+      "codepoints": [
+        "1F6E4",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🛢️",
+      "name": "oil drum",
+      "alias": "oil_drum",
+      "group": "Travel & Places",
+      "subgroup": "transport-ground",
+      "codepoints": [
+        "1F6E2",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "⛽",
+      "name": "fuel pump",
+      "alias": "fuel_pump",
+      "group": "Travel & Places",
+      "subgroup": "transport-ground",
+      "codepoints": [
+        "26FD"
+      ]
+    },
+    {
+      "emoji": "🛞",
+      "name": "wheel",
+      "alias": "wheel",
+      "group": "Travel & Places",
+      "subgroup": "transport-ground",
+      "codepoints": [
+        "1F6DE"
+      ]
+    },
+    {
+      "emoji": "🚨",
+      "name": "police car light",
+      "alias": "police_car_light",
+      "group": "Travel & Places",
+      "subgroup": "transport-ground",
+      "codepoints": [
+        "1F6A8"
+      ]
+    },
+    {
+      "emoji": "🚥",
+      "name": "horizontal traffic light",
+      "alias": "horizontal_traffic_light",
+      "group": "Travel & Places",
+      "subgroup": "transport-ground",
+      "codepoints": [
+        "1F6A5"
+      ]
+    },
+    {
+      "emoji": "🚦",
+      "name": "vertical traffic light",
+      "alias": "vertical_traffic_light",
+      "group": "Travel & Places",
+      "subgroup": "transport-ground",
+      "codepoints": [
+        "1F6A6"
+      ]
+    },
+    {
+      "emoji": "🛑",
+      "name": "stop sign",
+      "alias": "stop_sign",
+      "group": "Travel & Places",
+      "subgroup": "transport-ground",
+      "codepoints": [
+        "1F6D1"
+      ]
+    },
+    {
+      "emoji": "🚧",
+      "name": "construction",
+      "alias": "construction",
+      "group": "Travel & Places",
+      "subgroup": "transport-ground",
+      "codepoints": [
+        "1F6A7"
+      ]
+    },
+    {
+      "emoji": "⚓",
+      "name": "anchor",
+      "alias": "anchor",
+      "group": "Travel & Places",
+      "subgroup": "transport-water",
+      "codepoints": [
+        "2693"
+      ]
+    },
+    {
+      "emoji": "🛟",
+      "name": "ring buoy",
+      "alias": "ring_buoy",
+      "group": "Travel & Places",
+      "subgroup": "transport-water",
+      "codepoints": [
+        "1F6DF"
+      ]
+    },
+    {
+      "emoji": "⛵",
+      "name": "sailboat",
+      "alias": "sailboat",
+      "group": "Travel & Places",
+      "subgroup": "transport-water",
+      "codepoints": [
+        "26F5"
+      ]
+    },
+    {
+      "emoji": "🛶",
+      "name": "canoe",
+      "alias": "canoe",
+      "group": "Travel & Places",
+      "subgroup": "transport-water",
+      "codepoints": [
+        "1F6F6"
+      ]
+    },
+    {
+      "emoji": "🚤",
+      "name": "speedboat",
+      "alias": "speedboat",
+      "group": "Travel & Places",
+      "subgroup": "transport-water",
+      "codepoints": [
+        "1F6A4"
+      ]
+    },
+    {
+      "emoji": "🛳️",
+      "name": "passenger ship",
+      "alias": "passenger_ship",
+      "group": "Travel & Places",
+      "subgroup": "transport-water",
+      "codepoints": [
+        "1F6F3",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "⛴️",
+      "name": "ferry",
+      "alias": "ferry",
+      "group": "Travel & Places",
+      "subgroup": "transport-water",
+      "codepoints": [
+        "26F4",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🛥️",
+      "name": "motor boat",
+      "alias": "motor_boat",
+      "group": "Travel & Places",
+      "subgroup": "transport-water",
+      "codepoints": [
+        "1F6E5",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🚢",
+      "name": "ship",
+      "alias": "ship",
+      "group": "Travel & Places",
+      "subgroup": "transport-water",
+      "codepoints": [
+        "1F6A2"
+      ]
+    },
+    {
+      "emoji": "✈️",
+      "name": "airplane",
+      "alias": "airplane",
+      "group": "Travel & Places",
+      "subgroup": "transport-air",
+      "codepoints": [
+        "2708",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🛩️",
+      "name": "small airplane",
+      "alias": "small_airplane",
+      "group": "Travel & Places",
+      "subgroup": "transport-air",
+      "codepoints": [
+        "1F6E9",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🛫",
+      "name": "airplane departure",
+      "alias": "airplane_departure",
+      "group": "Travel & Places",
+      "subgroup": "transport-air",
+      "codepoints": [
+        "1F6EB"
+      ]
+    },
+    {
+      "emoji": "🛬",
+      "name": "airplane arrival",
+      "alias": "airplane_arrival",
+      "group": "Travel & Places",
+      "subgroup": "transport-air",
+      "codepoints": [
+        "1F6EC"
+      ]
+    },
+    {
+      "emoji": "🪂",
+      "name": "parachute",
+      "alias": "parachute",
+      "group": "Travel & Places",
+      "subgroup": "transport-air",
+      "codepoints": [
+        "1FA82"
+      ]
+    },
+    {
+      "emoji": "💺",
+      "name": "seat",
+      "alias": "seat",
+      "group": "Travel & Places",
+      "subgroup": "transport-air",
+      "codepoints": [
+        "1F4BA"
+      ]
+    },
+    {
+      "emoji": "🚁",
+      "name": "helicopter",
+      "alias": "helicopter",
+      "group": "Travel & Places",
+      "subgroup": "transport-air",
+      "codepoints": [
+        "1F681"
+      ]
+    },
+    {
+      "emoji": "🚟",
+      "name": "suspension railway",
+      "alias": "suspension_railway",
+      "group": "Travel & Places",
+      "subgroup": "transport-air",
+      "codepoints": [
+        "1F69F"
+      ]
+    },
+    {
+      "emoji": "🚠",
+      "name": "mountain cableway",
+      "alias": "mountain_cableway",
+      "group": "Travel & Places",
+      "subgroup": "transport-air",
+      "codepoints": [
+        "1F6A0"
+      ]
+    },
+    {
+      "emoji": "🚡",
+      "name": "aerial tramway",
+      "alias": "aerial_tramway",
+      "group": "Travel & Places",
+      "subgroup": "transport-air",
+      "codepoints": [
+        "1F6A1"
+      ]
+    },
+    {
+      "emoji": "🛰️",
+      "name": "satellite",
+      "alias": "satellite",
+      "group": "Travel & Places",
+      "subgroup": "transport-air",
+      "codepoints": [
+        "1F6F0",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🚀",
+      "name": "rocket",
+      "alias": "rocket",
+      "group": "Travel & Places",
+      "subgroup": "transport-air",
+      "codepoints": [
+        "1F680"
+      ]
+    },
+    {
+      "emoji": "🛸",
+      "name": "flying saucer",
+      "alias": "flying_saucer",
+      "group": "Travel & Places",
+      "subgroup": "transport-air",
+      "codepoints": [
+        "1F6F8"
+      ]
+    },
+    {
+      "emoji": "🛎️",
+      "name": "bellhop bell",
+      "alias": "bellhop_bell",
+      "group": "Travel & Places",
+      "subgroup": "hotel",
+      "codepoints": [
+        "1F6CE",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🧳",
+      "name": "luggage",
+      "alias": "luggage",
+      "group": "Travel & Places",
+      "subgroup": "hotel",
+      "codepoints": [
+        "1F9F3"
+      ]
+    },
+    {
+      "emoji": "⌛",
+      "name": "hourglass done",
+      "alias": "hourglass_done",
+      "group": "Travel & Places",
+      "subgroup": "time",
+      "codepoints": [
+        "231B"
+      ]
+    },
+    {
+      "emoji": "⏳",
+      "name": "hourglass not done",
+      "alias": "hourglass_not_done",
+      "group": "Travel & Places",
+      "subgroup": "time",
+      "codepoints": [
+        "23F3"
+      ]
+    },
+    {
+      "emoji": "⌚",
+      "name": "watch",
+      "alias": "watch",
+      "group": "Travel & Places",
+      "subgroup": "time",
+      "codepoints": [
+        "231A"
+      ]
+    },
+    {
+      "emoji": "⏰",
+      "name": "alarm clock",
+      "alias": "alarm_clock",
+      "group": "Travel & Places",
+      "subgroup": "time",
+      "codepoints": [
+        "23F0"
+      ]
+    },
+    {
+      "emoji": "⏱️",
+      "name": "stopwatch",
+      "alias": "stopwatch",
+      "group": "Travel & Places",
+      "subgroup": "time",
+      "codepoints": [
+        "23F1",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "⏲️",
+      "name": "timer clock",
+      "alias": "timer_clock",
+      "group": "Travel & Places",
+      "subgroup": "time",
+      "codepoints": [
+        "23F2",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🕰️",
+      "name": "mantelpiece clock",
+      "alias": "mantelpiece_clock",
+      "group": "Travel & Places",
+      "subgroup": "time",
+      "codepoints": [
+        "1F570",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🕛",
+      "name": "twelve o’clock",
+      "alias": "twelve_o_clock",
+      "group": "Travel & Places",
+      "subgroup": "time",
+      "codepoints": [
+        "1F55B"
+      ]
+    },
+    {
+      "emoji": "🕧",
+      "name": "twelve-thirty",
+      "alias": "twelve_thirty",
+      "group": "Travel & Places",
+      "subgroup": "time",
+      "codepoints": [
+        "1F567"
+      ]
+    },
+    {
+      "emoji": "🕐",
+      "name": "one o’clock",
+      "alias": "one_o_clock",
+      "group": "Travel & Places",
+      "subgroup": "time",
+      "codepoints": [
+        "1F550"
+      ]
+    },
+    {
+      "emoji": "🕜",
+      "name": "one-thirty",
+      "alias": "one_thirty",
+      "group": "Travel & Places",
+      "subgroup": "time",
+      "codepoints": [
+        "1F55C"
+      ]
+    },
+    {
+      "emoji": "🕑",
+      "name": "two o’clock",
+      "alias": "two_o_clock",
+      "group": "Travel & Places",
+      "subgroup": "time",
+      "codepoints": [
+        "1F551"
+      ]
+    },
+    {
+      "emoji": "🕝",
+      "name": "two-thirty",
+      "alias": "two_thirty",
+      "group": "Travel & Places",
+      "subgroup": "time",
+      "codepoints": [
+        "1F55D"
+      ]
+    },
+    {
+      "emoji": "🕒",
+      "name": "three o’clock",
+      "alias": "three_o_clock",
+      "group": "Travel & Places",
+      "subgroup": "time",
+      "codepoints": [
+        "1F552"
+      ]
+    },
+    {
+      "emoji": "🕞",
+      "name": "three-thirty",
+      "alias": "three_thirty",
+      "group": "Travel & Places",
+      "subgroup": "time",
+      "codepoints": [
+        "1F55E"
+      ]
+    },
+    {
+      "emoji": "🕓",
+      "name": "four o’clock",
+      "alias": "four_o_clock",
+      "group": "Travel & Places",
+      "subgroup": "time",
+      "codepoints": [
+        "1F553"
+      ]
+    },
+    {
+      "emoji": "🕟",
+      "name": "four-thirty",
+      "alias": "four_thirty",
+      "group": "Travel & Places",
+      "subgroup": "time",
+      "codepoints": [
+        "1F55F"
+      ]
+    },
+    {
+      "emoji": "🕔",
+      "name": "five o’clock",
+      "alias": "five_o_clock",
+      "group": "Travel & Places",
+      "subgroup": "time",
+      "codepoints": [
+        "1F554"
+      ]
+    },
+    {
+      "emoji": "🕠",
+      "name": "five-thirty",
+      "alias": "five_thirty",
+      "group": "Travel & Places",
+      "subgroup": "time",
+      "codepoints": [
+        "1F560"
+      ]
+    },
+    {
+      "emoji": "🕕",
+      "name": "six o’clock",
+      "alias": "six_o_clock",
+      "group": "Travel & Places",
+      "subgroup": "time",
+      "codepoints": [
+        "1F555"
+      ]
+    },
+    {
+      "emoji": "🕡",
+      "name": "six-thirty",
+      "alias": "six_thirty",
+      "group": "Travel & Places",
+      "subgroup": "time",
+      "codepoints": [
+        "1F561"
+      ]
+    },
+    {
+      "emoji": "🕖",
+      "name": "seven o’clock",
+      "alias": "seven_o_clock",
+      "group": "Travel & Places",
+      "subgroup": "time",
+      "codepoints": [
+        "1F556"
+      ]
+    },
+    {
+      "emoji": "🕢",
+      "name": "seven-thirty",
+      "alias": "seven_thirty",
+      "group": "Travel & Places",
+      "subgroup": "time",
+      "codepoints": [
+        "1F562"
+      ]
+    },
+    {
+      "emoji": "🕗",
+      "name": "eight o’clock",
+      "alias": "eight_o_clock",
+      "group": "Travel & Places",
+      "subgroup": "time",
+      "codepoints": [
+        "1F557"
+      ]
+    },
+    {
+      "emoji": "🕣",
+      "name": "eight-thirty",
+      "alias": "eight_thirty",
+      "group": "Travel & Places",
+      "subgroup": "time",
+      "codepoints": [
+        "1F563"
+      ]
+    },
+    {
+      "emoji": "🕘",
+      "name": "nine o’clock",
+      "alias": "nine_o_clock",
+      "group": "Travel & Places",
+      "subgroup": "time",
+      "codepoints": [
+        "1F558"
+      ]
+    },
+    {
+      "emoji": "🕤",
+      "name": "nine-thirty",
+      "alias": "nine_thirty",
+      "group": "Travel & Places",
+      "subgroup": "time",
+      "codepoints": [
+        "1F564"
+      ]
+    },
+    {
+      "emoji": "🕙",
+      "name": "ten o’clock",
+      "alias": "ten_o_clock",
+      "group": "Travel & Places",
+      "subgroup": "time",
+      "codepoints": [
+        "1F559"
+      ]
+    },
+    {
+      "emoji": "🕥",
+      "name": "ten-thirty",
+      "alias": "ten_thirty",
+      "group": "Travel & Places",
+      "subgroup": "time",
+      "codepoints": [
+        "1F565"
+      ]
+    },
+    {
+      "emoji": "🕚",
+      "name": "eleven o’clock",
+      "alias": "eleven_o_clock",
+      "group": "Travel & Places",
+      "subgroup": "time",
+      "codepoints": [
+        "1F55A"
+      ]
+    },
+    {
+      "emoji": "🕦",
+      "name": "eleven-thirty",
+      "alias": "eleven_thirty",
+      "group": "Travel & Places",
+      "subgroup": "time",
+      "codepoints": [
+        "1F566"
+      ]
+    },
+    {
+      "emoji": "🌑",
+      "name": "new moon",
+      "alias": "new_moon",
+      "group": "Travel & Places",
+      "subgroup": "sky & weather",
+      "codepoints": [
+        "1F311"
+      ]
+    },
+    {
+      "emoji": "🌒",
+      "name": "waxing crescent moon",
+      "alias": "waxing_crescent_moon",
+      "group": "Travel & Places",
+      "subgroup": "sky & weather",
+      "codepoints": [
+        "1F312"
+      ]
+    },
+    {
+      "emoji": "🌓",
+      "name": "first quarter moon",
+      "alias": "first_quarter_moon",
+      "group": "Travel & Places",
+      "subgroup": "sky & weather",
+      "codepoints": [
+        "1F313"
+      ]
+    },
+    {
+      "emoji": "🌔",
+      "name": "waxing gibbous moon",
+      "alias": "waxing_gibbous_moon",
+      "group": "Travel & Places",
+      "subgroup": "sky & weather",
+      "codepoints": [
+        "1F314"
+      ]
+    },
+    {
+      "emoji": "🌕",
+      "name": "full moon",
+      "alias": "full_moon",
+      "group": "Travel & Places",
+      "subgroup": "sky & weather",
+      "codepoints": [
+        "1F315"
+      ]
+    },
+    {
+      "emoji": "🌖",
+      "name": "waning gibbous moon",
+      "alias": "waning_gibbous_moon",
+      "group": "Travel & Places",
+      "subgroup": "sky & weather",
+      "codepoints": [
+        "1F316"
+      ]
+    },
+    {
+      "emoji": "🌗",
+      "name": "last quarter moon",
+      "alias": "last_quarter_moon",
+      "group": "Travel & Places",
+      "subgroup": "sky & weather",
+      "codepoints": [
+        "1F317"
+      ]
+    },
+    {
+      "emoji": "🌘",
+      "name": "waning crescent moon",
+      "alias": "waning_crescent_moon",
+      "group": "Travel & Places",
+      "subgroup": "sky & weather",
+      "codepoints": [
+        "1F318"
+      ]
+    },
+    {
+      "emoji": "🌙",
+      "name": "crescent moon",
+      "alias": "crescent_moon",
+      "group": "Travel & Places",
+      "subgroup": "sky & weather",
+      "codepoints": [
+        "1F319"
+      ]
+    },
+    {
+      "emoji": "🌚",
+      "name": "new moon face",
+      "alias": "new_moon_face",
+      "group": "Travel & Places",
+      "subgroup": "sky & weather",
+      "codepoints": [
+        "1F31A"
+      ]
+    },
+    {
+      "emoji": "🌛",
+      "name": "first quarter moon face",
+      "alias": "first_quarter_moon_face",
+      "group": "Travel & Places",
+      "subgroup": "sky & weather",
+      "codepoints": [
+        "1F31B"
+      ]
+    },
+    {
+      "emoji": "🌜",
+      "name": "last quarter moon face",
+      "alias": "last_quarter_moon_face",
+      "group": "Travel & Places",
+      "subgroup": "sky & weather",
+      "codepoints": [
+        "1F31C"
+      ]
+    },
+    {
+      "emoji": "🌡️",
+      "name": "thermometer",
+      "alias": "thermometer",
+      "group": "Travel & Places",
+      "subgroup": "sky & weather",
+      "codepoints": [
+        "1F321",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "☀️",
+      "name": "sun",
+      "alias": "sun",
+      "group": "Travel & Places",
+      "subgroup": "sky & weather",
+      "codepoints": [
+        "2600",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🌝",
+      "name": "full moon face",
+      "alias": "full_moon_face",
+      "group": "Travel & Places",
+      "subgroup": "sky & weather",
+      "codepoints": [
+        "1F31D"
+      ]
+    },
+    {
+      "emoji": "🌞",
+      "name": "sun with face",
+      "alias": "sun_with_face",
+      "group": "Travel & Places",
+      "subgroup": "sky & weather",
+      "codepoints": [
+        "1F31E"
+      ]
+    },
+    {
+      "emoji": "🪐",
+      "name": "ringed planet",
+      "alias": "ringed_planet",
+      "group": "Travel & Places",
+      "subgroup": "sky & weather",
+      "codepoints": [
+        "1FA90"
+      ]
+    },
+    {
+      "emoji": "⭐",
+      "name": "star",
+      "alias": "star",
+      "group": "Travel & Places",
+      "subgroup": "sky & weather",
+      "codepoints": [
+        "2B50"
+      ]
+    },
+    {
+      "emoji": "🌟",
+      "name": "glowing star",
+      "alias": "glowing_star",
+      "group": "Travel & Places",
+      "subgroup": "sky & weather",
+      "codepoints": [
+        "1F31F"
+      ]
+    },
+    {
+      "emoji": "🌠",
+      "name": "shooting star",
+      "alias": "shooting_star",
+      "group": "Travel & Places",
+      "subgroup": "sky & weather",
+      "codepoints": [
+        "1F320"
+      ]
+    },
+    {
+      "emoji": "🌌",
+      "name": "milky way",
+      "alias": "milky_way",
+      "group": "Travel & Places",
+      "subgroup": "sky & weather",
+      "codepoints": [
+        "1F30C"
+      ]
+    },
+    {
+      "emoji": "☁️",
+      "name": "cloud",
+      "alias": "cloud",
+      "group": "Travel & Places",
+      "subgroup": "sky & weather",
+      "codepoints": [
+        "2601",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "⛅",
+      "name": "sun behind cloud",
+      "alias": "sun_behind_cloud",
+      "group": "Travel & Places",
+      "subgroup": "sky & weather",
+      "codepoints": [
+        "26C5"
+      ]
+    },
+    {
+      "emoji": "⛈️",
+      "name": "cloud with lightning and rain",
+      "alias": "cloud_with_lightning_and_rain",
+      "group": "Travel & Places",
+      "subgroup": "sky & weather",
+      "codepoints": [
+        "26C8",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🌤️",
+      "name": "sun behind small cloud",
+      "alias": "sun_behind_small_cloud",
+      "group": "Travel & Places",
+      "subgroup": "sky & weather",
+      "codepoints": [
+        "1F324",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🌥️",
+      "name": "sun behind large cloud",
+      "alias": "sun_behind_large_cloud",
+      "group": "Travel & Places",
+      "subgroup": "sky & weather",
+      "codepoints": [
+        "1F325",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🌦️",
+      "name": "sun behind rain cloud",
+      "alias": "sun_behind_rain_cloud",
+      "group": "Travel & Places",
+      "subgroup": "sky & weather",
+      "codepoints": [
+        "1F326",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🌧️",
+      "name": "cloud with rain",
+      "alias": "cloud_with_rain",
+      "group": "Travel & Places",
+      "subgroup": "sky & weather",
+      "codepoints": [
+        "1F327",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🌨️",
+      "name": "cloud with snow",
+      "alias": "cloud_with_snow",
+      "group": "Travel & Places",
+      "subgroup": "sky & weather",
+      "codepoints": [
+        "1F328",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🌩️",
+      "name": "cloud with lightning",
+      "alias": "cloud_with_lightning",
+      "group": "Travel & Places",
+      "subgroup": "sky & weather",
+      "codepoints": [
+        "1F329",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🌪️",
+      "name": "tornado",
+      "alias": "tornado",
+      "group": "Travel & Places",
+      "subgroup": "sky & weather",
+      "codepoints": [
+        "1F32A",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🌫️",
+      "name": "fog",
+      "alias": "fog",
+      "group": "Travel & Places",
+      "subgroup": "sky & weather",
+      "codepoints": [
+        "1F32B",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🌬️",
+      "name": "wind face",
+      "alias": "wind_face",
+      "group": "Travel & Places",
+      "subgroup": "sky & weather",
+      "codepoints": [
+        "1F32C",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🌀",
+      "name": "cyclone",
+      "alias": "cyclone",
+      "group": "Travel & Places",
+      "subgroup": "sky & weather",
+      "codepoints": [
+        "1F300"
+      ]
+    },
+    {
+      "emoji": "🌈",
+      "name": "rainbow",
+      "alias": "rainbow",
+      "group": "Travel & Places",
+      "subgroup": "sky & weather",
+      "codepoints": [
+        "1F308"
+      ]
+    },
+    {
+      "emoji": "🌂",
+      "name": "closed umbrella",
+      "alias": "closed_umbrella",
+      "group": "Travel & Places",
+      "subgroup": "sky & weather",
+      "codepoints": [
+        "1F302"
+      ]
+    },
+    {
+      "emoji": "☂️",
+      "name": "umbrella",
+      "alias": "umbrella",
+      "group": "Travel & Places",
+      "subgroup": "sky & weather",
+      "codepoints": [
+        "2602",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "☔",
+      "name": "umbrella with rain drops",
+      "alias": "umbrella_with_rain_drops",
+      "group": "Travel & Places",
+      "subgroup": "sky & weather",
+      "codepoints": [
+        "2614"
+      ]
+    },
+    {
+      "emoji": "⛱️",
+      "name": "umbrella on ground",
+      "alias": "umbrella_on_ground",
+      "group": "Travel & Places",
+      "subgroup": "sky & weather",
+      "codepoints": [
+        "26F1",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "⚡",
+      "name": "high voltage",
+      "alias": "high_voltage",
+      "group": "Travel & Places",
+      "subgroup": "sky & weather",
+      "codepoints": [
+        "26A1"
+      ]
+    },
+    {
+      "emoji": "❄️",
+      "name": "snowflake",
+      "alias": "snowflake",
+      "group": "Travel & Places",
+      "subgroup": "sky & weather",
+      "codepoints": [
+        "2744",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "☃️",
+      "name": "snowman",
+      "alias": "snowman",
+      "group": "Travel & Places",
+      "subgroup": "sky & weather",
+      "codepoints": [
+        "2603",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "⛄",
+      "name": "snowman without snow",
+      "alias": "snowman_without_snow",
+      "group": "Travel & Places",
+      "subgroup": "sky & weather",
+      "codepoints": [
+        "26C4"
+      ]
+    },
+    {
+      "emoji": "☄️",
+      "name": "comet",
+      "alias": "comet",
+      "group": "Travel & Places",
+      "subgroup": "sky & weather",
+      "codepoints": [
+        "2604",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🔥",
+      "name": "fire",
+      "alias": "fire",
+      "group": "Travel & Places",
+      "subgroup": "sky & weather",
+      "codepoints": [
+        "1F525"
+      ]
+    },
+    {
+      "emoji": "💧",
+      "name": "droplet",
+      "alias": "droplet",
+      "group": "Travel & Places",
+      "subgroup": "sky & weather",
+      "codepoints": [
+        "1F4A7"
+      ]
+    },
+    {
+      "emoji": "🌊",
+      "name": "water wave",
+      "alias": "water_wave",
+      "group": "Travel & Places",
+      "subgroup": "sky & weather",
+      "codepoints": [
+        "1F30A"
+      ]
+    },
+    {
+      "emoji": "👓",
+      "name": "glasses",
+      "alias": "glasses",
+      "group": "Objects",
+      "subgroup": "clothing",
+      "codepoints": [
+        "1F453"
+      ]
+    },
+    {
+      "emoji": "🕶️",
+      "name": "sunglasses",
+      "alias": "sunglasses",
+      "group": "Objects",
+      "subgroup": "clothing",
+      "codepoints": [
+        "1F576",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🥽",
+      "name": "goggles",
+      "alias": "goggles",
+      "group": "Objects",
+      "subgroup": "clothing",
+      "codepoints": [
+        "1F97D"
+      ]
+    },
+    {
+      "emoji": "🥼",
+      "name": "lab coat",
+      "alias": "lab_coat",
+      "group": "Objects",
+      "subgroup": "clothing",
+      "codepoints": [
+        "1F97C"
+      ]
+    },
+    {
+      "emoji": "🦺",
+      "name": "safety vest",
+      "alias": "safety_vest",
+      "group": "Objects",
+      "subgroup": "clothing",
+      "codepoints": [
+        "1F9BA"
+      ]
+    },
+    {
+      "emoji": "👔",
+      "name": "necktie",
+      "alias": "necktie",
+      "group": "Objects",
+      "subgroup": "clothing",
+      "codepoints": [
+        "1F454"
+      ]
+    },
+    {
+      "emoji": "👕",
+      "name": "t-shirt",
+      "alias": "t_shirt",
+      "group": "Objects",
+      "subgroup": "clothing",
+      "codepoints": [
+        "1F455"
+      ]
+    },
+    {
+      "emoji": "👖",
+      "name": "jeans",
+      "alias": "jeans",
+      "group": "Objects",
+      "subgroup": "clothing",
+      "codepoints": [
+        "1F456"
+      ]
+    },
+    {
+      "emoji": "🧣",
+      "name": "scarf",
+      "alias": "scarf",
+      "group": "Objects",
+      "subgroup": "clothing",
+      "codepoints": [
+        "1F9E3"
+      ]
+    },
+    {
+      "emoji": "🧤",
+      "name": "gloves",
+      "alias": "gloves",
+      "group": "Objects",
+      "subgroup": "clothing",
+      "codepoints": [
+        "1F9E4"
+      ]
+    },
+    {
+      "emoji": "🧥",
+      "name": "coat",
+      "alias": "coat",
+      "group": "Objects",
+      "subgroup": "clothing",
+      "codepoints": [
+        "1F9E5"
+      ]
+    },
+    {
+      "emoji": "🧦",
+      "name": "socks",
+      "alias": "socks",
+      "group": "Objects",
+      "subgroup": "clothing",
+      "codepoints": [
+        "1F9E6"
+      ]
+    },
+    {
+      "emoji": "👗",
+      "name": "dress",
+      "alias": "dress",
+      "group": "Objects",
+      "subgroup": "clothing",
+      "codepoints": [
+        "1F457"
+      ]
+    },
+    {
+      "emoji": "👘",
+      "name": "kimono",
+      "alias": "kimono",
+      "group": "Objects",
+      "subgroup": "clothing",
+      "codepoints": [
+        "1F458"
+      ]
+    },
+    {
+      "emoji": "🥻",
+      "name": "sari",
+      "alias": "sari",
+      "group": "Objects",
+      "subgroup": "clothing",
+      "codepoints": [
+        "1F97B"
+      ]
+    },
+    {
+      "emoji": "🩱",
+      "name": "one-piece swimsuit",
+      "alias": "one_piece_swimsuit",
+      "group": "Objects",
+      "subgroup": "clothing",
+      "codepoints": [
+        "1FA71"
+      ]
+    },
+    {
+      "emoji": "🩲",
+      "name": "briefs",
+      "alias": "briefs",
+      "group": "Objects",
+      "subgroup": "clothing",
+      "codepoints": [
+        "1FA72"
+      ]
+    },
+    {
+      "emoji": "🩳",
+      "name": "shorts",
+      "alias": "shorts",
+      "group": "Objects",
+      "subgroup": "clothing",
+      "codepoints": [
+        "1FA73"
+      ]
+    },
+    {
+      "emoji": "👙",
+      "name": "bikini",
+      "alias": "bikini",
+      "group": "Objects",
+      "subgroup": "clothing",
+      "codepoints": [
+        "1F459"
+      ]
+    },
+    {
+      "emoji": "👚",
+      "name": "woman’s clothes",
+      "alias": "woman_s_clothes",
+      "group": "Objects",
+      "subgroup": "clothing",
+      "codepoints": [
+        "1F45A"
+      ]
+    },
+    {
+      "emoji": "🪭",
+      "name": "folding hand fan",
+      "alias": "folding_hand_fan",
+      "group": "Objects",
+      "subgroup": "clothing",
+      "codepoints": [
+        "1FAAD"
+      ]
+    },
+    {
+      "emoji": "👛",
+      "name": "purse",
+      "alias": "purse",
+      "group": "Objects",
+      "subgroup": "clothing",
+      "codepoints": [
+        "1F45B"
+      ]
+    },
+    {
+      "emoji": "👜",
+      "name": "handbag",
+      "alias": "handbag",
+      "group": "Objects",
+      "subgroup": "clothing",
+      "codepoints": [
+        "1F45C"
+      ]
+    },
+    {
+      "emoji": "👝",
+      "name": "clutch bag",
+      "alias": "clutch_bag",
+      "group": "Objects",
+      "subgroup": "clothing",
+      "codepoints": [
+        "1F45D"
+      ]
+    },
+    {
+      "emoji": "🛍️",
+      "name": "shopping bags",
+      "alias": "shopping_bags",
+      "group": "Objects",
+      "subgroup": "clothing",
+      "codepoints": [
+        "1F6CD",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🎒",
+      "name": "backpack",
+      "alias": "backpack",
+      "group": "Objects",
+      "subgroup": "clothing",
+      "codepoints": [
+        "1F392"
+      ]
+    },
+    {
+      "emoji": "🩴",
+      "name": "thong sandal",
+      "alias": "thong_sandal",
+      "group": "Objects",
+      "subgroup": "clothing",
+      "codepoints": [
+        "1FA74"
+      ]
+    },
+    {
+      "emoji": "👞",
+      "name": "man’s shoe",
+      "alias": "man_s_shoe",
+      "group": "Objects",
+      "subgroup": "clothing",
+      "codepoints": [
+        "1F45E"
+      ]
+    },
+    {
+      "emoji": "👟",
+      "name": "running shoe",
+      "alias": "running_shoe",
+      "group": "Objects",
+      "subgroup": "clothing",
+      "codepoints": [
+        "1F45F"
+      ]
+    },
+    {
+      "emoji": "🥾",
+      "name": "hiking boot",
+      "alias": "hiking_boot",
+      "group": "Objects",
+      "subgroup": "clothing",
+      "codepoints": [
+        "1F97E"
+      ]
+    },
+    {
+      "emoji": "🥿",
+      "name": "flat shoe",
+      "alias": "flat_shoe",
+      "group": "Objects",
+      "subgroup": "clothing",
+      "codepoints": [
+        "1F97F"
+      ]
+    },
+    {
+      "emoji": "👠",
+      "name": "high-heeled shoe",
+      "alias": "high_heeled_shoe",
+      "group": "Objects",
+      "subgroup": "clothing",
+      "codepoints": [
+        "1F460"
+      ]
+    },
+    {
+      "emoji": "👡",
+      "name": "woman’s sandal",
+      "alias": "woman_s_sandal",
+      "group": "Objects",
+      "subgroup": "clothing",
+      "codepoints": [
+        "1F461"
+      ]
+    },
+    {
+      "emoji": "🩰",
+      "name": "ballet shoes",
+      "alias": "ballet_shoes",
+      "group": "Objects",
+      "subgroup": "clothing",
+      "codepoints": [
+        "1FA70"
+      ]
+    },
+    {
+      "emoji": "👢",
+      "name": "woman’s boot",
+      "alias": "woman_s_boot",
+      "group": "Objects",
+      "subgroup": "clothing",
+      "codepoints": [
+        "1F462"
+      ]
+    },
+    {
+      "emoji": "🪮",
+      "name": "hair pick",
+      "alias": "hair_pick",
+      "group": "Objects",
+      "subgroup": "clothing",
+      "codepoints": [
+        "1FAAE"
+      ]
+    },
+    {
+      "emoji": "👑",
+      "name": "crown",
+      "alias": "crown",
+      "group": "Objects",
+      "subgroup": "clothing",
+      "codepoints": [
+        "1F451"
+      ]
+    },
+    {
+      "emoji": "👒",
+      "name": "woman’s hat",
+      "alias": "woman_s_hat",
+      "group": "Objects",
+      "subgroup": "clothing",
+      "codepoints": [
+        "1F452"
+      ]
+    },
+    {
+      "emoji": "🎩",
+      "name": "top hat",
+      "alias": "top_hat",
+      "group": "Objects",
+      "subgroup": "clothing",
+      "codepoints": [
+        "1F3A9"
+      ]
+    },
+    {
+      "emoji": "🎓",
+      "name": "graduation cap",
+      "alias": "graduation_cap",
+      "group": "Objects",
+      "subgroup": "clothing",
+      "codepoints": [
+        "1F393"
+      ]
+    },
+    {
+      "emoji": "🧢",
+      "name": "billed cap",
+      "alias": "billed_cap",
+      "group": "Objects",
+      "subgroup": "clothing",
+      "codepoints": [
+        "1F9E2"
+      ]
+    },
+    {
+      "emoji": "🪖",
+      "name": "military helmet",
+      "alias": "military_helmet",
+      "group": "Objects",
+      "subgroup": "clothing",
+      "codepoints": [
+        "1FA96"
+      ]
+    },
+    {
+      "emoji": "⛑️",
+      "name": "rescue worker’s helmet",
+      "alias": "rescue_worker_s_helmet",
+      "group": "Objects",
+      "subgroup": "clothing",
+      "codepoints": [
+        "26D1",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "📿",
+      "name": "prayer beads",
+      "alias": "prayer_beads",
+      "group": "Objects",
+      "subgroup": "clothing",
+      "codepoints": [
+        "1F4FF"
+      ]
+    },
+    {
+      "emoji": "💄",
+      "name": "lipstick",
+      "alias": "lipstick",
+      "group": "Objects",
+      "subgroup": "clothing",
+      "codepoints": [
+        "1F484"
+      ]
+    },
+    {
+      "emoji": "💍",
+      "name": "ring",
+      "alias": "ring",
+      "group": "Objects",
+      "subgroup": "clothing",
+      "codepoints": [
+        "1F48D"
+      ]
+    },
+    {
+      "emoji": "💎",
+      "name": "gem stone",
+      "alias": "gem_stone",
+      "group": "Objects",
+      "subgroup": "clothing",
+      "codepoints": [
+        "1F48E"
+      ]
+    },
+    {
+      "emoji": "🔇",
+      "name": "muted speaker",
+      "alias": "muted_speaker",
+      "group": "Objects",
+      "subgroup": "sound",
+      "codepoints": [
+        "1F507"
+      ]
+    },
+    {
+      "emoji": "🔈",
+      "name": "speaker low volume",
+      "alias": "speaker_low_volume",
+      "group": "Objects",
+      "subgroup": "sound",
+      "codepoints": [
+        "1F508"
+      ]
+    },
+    {
+      "emoji": "🔉",
+      "name": "speaker medium volume",
+      "alias": "speaker_medium_volume",
+      "group": "Objects",
+      "subgroup": "sound",
+      "codepoints": [
+        "1F509"
+      ]
+    },
+    {
+      "emoji": "🔊",
+      "name": "speaker high volume",
+      "alias": "speaker_high_volume",
+      "group": "Objects",
+      "subgroup": "sound",
+      "codepoints": [
+        "1F50A"
+      ]
+    },
+    {
+      "emoji": "📢",
+      "name": "loudspeaker",
+      "alias": "loudspeaker",
+      "group": "Objects",
+      "subgroup": "sound",
+      "codepoints": [
+        "1F4E2"
+      ]
+    },
+    {
+      "emoji": "📣",
+      "name": "megaphone",
+      "alias": "megaphone",
+      "group": "Objects",
+      "subgroup": "sound",
+      "codepoints": [
+        "1F4E3"
+      ]
+    },
+    {
+      "emoji": "📯",
+      "name": "postal horn",
+      "alias": "postal_horn",
+      "group": "Objects",
+      "subgroup": "sound",
+      "codepoints": [
+        "1F4EF"
+      ]
+    },
+    {
+      "emoji": "🔔",
+      "name": "bell",
+      "alias": "bell",
+      "group": "Objects",
+      "subgroup": "sound",
+      "codepoints": [
+        "1F514"
+      ]
+    },
+    {
+      "emoji": "🔕",
+      "name": "bell with slash",
+      "alias": "bell_with_slash",
+      "group": "Objects",
+      "subgroup": "sound",
+      "codepoints": [
+        "1F515"
+      ]
+    },
+    {
+      "emoji": "🎼",
+      "name": "musical score",
+      "alias": "musical_score",
+      "group": "Objects",
+      "subgroup": "music",
+      "codepoints": [
+        "1F3BC"
+      ]
+    },
+    {
+      "emoji": "🎵",
+      "name": "musical note",
+      "alias": "musical_note",
+      "group": "Objects",
+      "subgroup": "music",
+      "codepoints": [
+        "1F3B5"
+      ]
+    },
+    {
+      "emoji": "🎶",
+      "name": "musical notes",
+      "alias": "musical_notes",
+      "group": "Objects",
+      "subgroup": "music",
+      "codepoints": [
+        "1F3B6"
+      ]
+    },
+    {
+      "emoji": "🎙️",
+      "name": "studio microphone",
+      "alias": "studio_microphone",
+      "group": "Objects",
+      "subgroup": "music",
+      "codepoints": [
+        "1F399",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🎚️",
+      "name": "level slider",
+      "alias": "level_slider",
+      "group": "Objects",
+      "subgroup": "music",
+      "codepoints": [
+        "1F39A",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🎛️",
+      "name": "control knobs",
+      "alias": "control_knobs",
+      "group": "Objects",
+      "subgroup": "music",
+      "codepoints": [
+        "1F39B",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🎤",
+      "name": "microphone",
+      "alias": "microphone",
+      "group": "Objects",
+      "subgroup": "music",
+      "codepoints": [
+        "1F3A4"
+      ]
+    },
+    {
+      "emoji": "🎧",
+      "name": "headphone",
+      "alias": "headphone",
+      "group": "Objects",
+      "subgroup": "music",
+      "codepoints": [
+        "1F3A7"
+      ]
+    },
+    {
+      "emoji": "📻",
+      "name": "radio",
+      "alias": "radio",
+      "group": "Objects",
+      "subgroup": "music",
+      "codepoints": [
+        "1F4FB"
+      ]
+    },
+    {
+      "emoji": "🎷",
+      "name": "saxophone",
+      "alias": "saxophone",
+      "group": "Objects",
+      "subgroup": "musical-instrument",
+      "codepoints": [
+        "1F3B7"
+      ]
+    },
+    {
+      "emoji": "🪗",
+      "name": "accordion",
+      "alias": "accordion",
+      "group": "Objects",
+      "subgroup": "musical-instrument",
+      "codepoints": [
+        "1FA97"
+      ]
+    },
+    {
+      "emoji": "🎸",
+      "name": "guitar",
+      "alias": "guitar",
+      "group": "Objects",
+      "subgroup": "musical-instrument",
+      "codepoints": [
+        "1F3B8"
+      ]
+    },
+    {
+      "emoji": "🎹",
+      "name": "musical keyboard",
+      "alias": "musical_keyboard",
+      "group": "Objects",
+      "subgroup": "musical-instrument",
+      "codepoints": [
+        "1F3B9"
+      ]
+    },
+    {
+      "emoji": "🎺",
+      "name": "trumpet",
+      "alias": "trumpet",
+      "group": "Objects",
+      "subgroup": "musical-instrument",
+      "codepoints": [
+        "1F3BA"
+      ]
+    },
+    {
+      "emoji": "🎻",
+      "name": "violin",
+      "alias": "violin",
+      "group": "Objects",
+      "subgroup": "musical-instrument",
+      "codepoints": [
+        "1F3BB"
+      ]
+    },
+    {
+      "emoji": "🪕",
+      "name": "banjo",
+      "alias": "banjo",
+      "group": "Objects",
+      "subgroup": "musical-instrument",
+      "codepoints": [
+        "1FA95"
+      ]
+    },
+    {
+      "emoji": "🥁",
+      "name": "drum",
+      "alias": "drum",
+      "group": "Objects",
+      "subgroup": "musical-instrument",
+      "codepoints": [
+        "1F941"
+      ]
+    },
+    {
+      "emoji": "🪘",
+      "name": "long drum",
+      "alias": "long_drum",
+      "group": "Objects",
+      "subgroup": "musical-instrument",
+      "codepoints": [
+        "1FA98"
+      ]
+    },
+    {
+      "emoji": "🪇",
+      "name": "maracas",
+      "alias": "maracas",
+      "group": "Objects",
+      "subgroup": "musical-instrument",
+      "codepoints": [
+        "1FA87"
+      ]
+    },
+    {
+      "emoji": "🪈",
+      "name": "flute",
+      "alias": "flute",
+      "group": "Objects",
+      "subgroup": "musical-instrument",
+      "codepoints": [
+        "1FA88"
+      ]
+    },
+    {
+      "emoji": "🪉",
+      "name": "harp",
+      "alias": "harp",
+      "group": "Objects",
+      "subgroup": "musical-instrument",
+      "codepoints": [
+        "1FA89"
+      ]
+    },
+    {
+      "emoji": "📱",
+      "name": "mobile phone",
+      "alias": "mobile_phone",
+      "group": "Objects",
+      "subgroup": "phone",
+      "codepoints": [
+        "1F4F1"
+      ]
+    },
+    {
+      "emoji": "📲",
+      "name": "mobile phone with arrow",
+      "alias": "mobile_phone_with_arrow",
+      "group": "Objects",
+      "subgroup": "phone",
+      "codepoints": [
+        "1F4F2"
+      ]
+    },
+    {
+      "emoji": "☎️",
+      "name": "telephone",
+      "alias": "telephone",
+      "group": "Objects",
+      "subgroup": "phone",
+      "codepoints": [
+        "260E",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "📞",
+      "name": "telephone receiver",
+      "alias": "telephone_receiver",
+      "group": "Objects",
+      "subgroup": "phone",
+      "codepoints": [
+        "1F4DE"
+      ]
+    },
+    {
+      "emoji": "📟",
+      "name": "pager",
+      "alias": "pager",
+      "group": "Objects",
+      "subgroup": "phone",
+      "codepoints": [
+        "1F4DF"
+      ]
+    },
+    {
+      "emoji": "📠",
+      "name": "fax machine",
+      "alias": "fax_machine",
+      "group": "Objects",
+      "subgroup": "phone",
+      "codepoints": [
+        "1F4E0"
+      ]
+    },
+    {
+      "emoji": "🔋",
+      "name": "battery",
+      "alias": "battery",
+      "group": "Objects",
+      "subgroup": "computer",
+      "codepoints": [
+        "1F50B"
+      ]
+    },
+    {
+      "emoji": "🪫",
+      "name": "low battery",
+      "alias": "low_battery",
+      "group": "Objects",
+      "subgroup": "computer",
+      "codepoints": [
+        "1FAAB"
+      ]
+    },
+    {
+      "emoji": "🔌",
+      "name": "electric plug",
+      "alias": "electric_plug",
+      "group": "Objects",
+      "subgroup": "computer",
+      "codepoints": [
+        "1F50C"
+      ]
+    },
+    {
+      "emoji": "💻",
+      "name": "laptop",
+      "alias": "laptop",
+      "group": "Objects",
+      "subgroup": "computer",
+      "codepoints": [
+        "1F4BB"
+      ]
+    },
+    {
+      "emoji": "🖥️",
+      "name": "desktop computer",
+      "alias": "desktop_computer",
+      "group": "Objects",
+      "subgroup": "computer",
+      "codepoints": [
+        "1F5A5",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🖨️",
+      "name": "printer",
+      "alias": "printer",
+      "group": "Objects",
+      "subgroup": "computer",
+      "codepoints": [
+        "1F5A8",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "⌨️",
+      "name": "keyboard",
+      "alias": "keyboard",
+      "group": "Objects",
+      "subgroup": "computer",
+      "codepoints": [
+        "2328",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🖱️",
+      "name": "computer mouse",
+      "alias": "computer_mouse",
+      "group": "Objects",
+      "subgroup": "computer",
+      "codepoints": [
+        "1F5B1",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🖲️",
+      "name": "trackball",
+      "alias": "trackball",
+      "group": "Objects",
+      "subgroup": "computer",
+      "codepoints": [
+        "1F5B2",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "💽",
+      "name": "computer disk",
+      "alias": "computer_disk",
+      "group": "Objects",
+      "subgroup": "computer",
+      "codepoints": [
+        "1F4BD"
+      ]
+    },
+    {
+      "emoji": "💾",
+      "name": "floppy disk",
+      "alias": "floppy_disk",
+      "group": "Objects",
+      "subgroup": "computer",
+      "codepoints": [
+        "1F4BE"
+      ]
+    },
+    {
+      "emoji": "💿",
+      "name": "optical disk",
+      "alias": "optical_disk",
+      "group": "Objects",
+      "subgroup": "computer",
+      "codepoints": [
+        "1F4BF"
+      ]
+    },
+    {
+      "emoji": "📀",
+      "name": "dvd",
+      "alias": "dvd",
+      "group": "Objects",
+      "subgroup": "computer",
+      "codepoints": [
+        "1F4C0"
+      ]
+    },
+    {
+      "emoji": "🧮",
+      "name": "abacus",
+      "alias": "abacus",
+      "group": "Objects",
+      "subgroup": "computer",
+      "codepoints": [
+        "1F9EE"
+      ]
+    },
+    {
+      "emoji": "🎥",
+      "name": "movie camera",
+      "alias": "movie_camera",
+      "group": "Objects",
+      "subgroup": "light & video",
+      "codepoints": [
+        "1F3A5"
+      ]
+    },
+    {
+      "emoji": "🎞️",
+      "name": "film frames",
+      "alias": "film_frames",
+      "group": "Objects",
+      "subgroup": "light & video",
+      "codepoints": [
+        "1F39E",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "📽️",
+      "name": "film projector",
+      "alias": "film_projector",
+      "group": "Objects",
+      "subgroup": "light & video",
+      "codepoints": [
+        "1F4FD",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🎬",
+      "name": "clapper board",
+      "alias": "clapper_board",
+      "group": "Objects",
+      "subgroup": "light & video",
+      "codepoints": [
+        "1F3AC"
+      ]
+    },
+    {
+      "emoji": "📺",
+      "name": "television",
+      "alias": "television",
+      "group": "Objects",
+      "subgroup": "light & video",
+      "codepoints": [
+        "1F4FA"
+      ]
+    },
+    {
+      "emoji": "📷",
+      "name": "camera",
+      "alias": "camera",
+      "group": "Objects",
+      "subgroup": "light & video",
+      "codepoints": [
+        "1F4F7"
+      ]
+    },
+    {
+      "emoji": "📸",
+      "name": "camera with flash",
+      "alias": "camera_with_flash",
+      "group": "Objects",
+      "subgroup": "light & video",
+      "codepoints": [
+        "1F4F8"
+      ]
+    },
+    {
+      "emoji": "📹",
+      "name": "video camera",
+      "alias": "video_camera",
+      "group": "Objects",
+      "subgroup": "light & video",
+      "codepoints": [
+        "1F4F9"
+      ]
+    },
+    {
+      "emoji": "📼",
+      "name": "videocassette",
+      "alias": "videocassette",
+      "group": "Objects",
+      "subgroup": "light & video",
+      "codepoints": [
+        "1F4FC"
+      ]
+    },
+    {
+      "emoji": "🔍",
+      "name": "magnifying glass tilted left",
+      "alias": "magnifying_glass_tilted_left",
+      "group": "Objects",
+      "subgroup": "light & video",
+      "codepoints": [
+        "1F50D"
+      ]
+    },
+    {
+      "emoji": "🔎",
+      "name": "magnifying glass tilted right",
+      "alias": "magnifying_glass_tilted_right",
+      "group": "Objects",
+      "subgroup": "light & video",
+      "codepoints": [
+        "1F50E"
+      ]
+    },
+    {
+      "emoji": "🕯️",
+      "name": "candle",
+      "alias": "candle",
+      "group": "Objects",
+      "subgroup": "light & video",
+      "codepoints": [
+        "1F56F",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "💡",
+      "name": "light bulb",
+      "alias": "light_bulb",
+      "group": "Objects",
+      "subgroup": "light & video",
+      "codepoints": [
+        "1F4A1"
+      ]
+    },
+    {
+      "emoji": "🔦",
+      "name": "flashlight",
+      "alias": "flashlight",
+      "group": "Objects",
+      "subgroup": "light & video",
+      "codepoints": [
+        "1F526"
+      ]
+    },
+    {
+      "emoji": "🏮",
+      "name": "red paper lantern",
+      "alias": "red_paper_lantern",
+      "group": "Objects",
+      "subgroup": "light & video",
+      "codepoints": [
+        "1F3EE"
+      ]
+    },
+    {
+      "emoji": "🪔",
+      "name": "diya lamp",
+      "alias": "diya_lamp",
+      "group": "Objects",
+      "subgroup": "light & video",
+      "codepoints": [
+        "1FA94"
+      ]
+    },
+    {
+      "emoji": "📔",
+      "name": "notebook with decorative cover",
+      "alias": "notebook_with_decorative_cover",
+      "group": "Objects",
+      "subgroup": "book-paper",
+      "codepoints": [
+        "1F4D4"
+      ]
+    },
+    {
+      "emoji": "📕",
+      "name": "closed book",
+      "alias": "closed_book",
+      "group": "Objects",
+      "subgroup": "book-paper",
+      "codepoints": [
+        "1F4D5"
+      ]
+    },
+    {
+      "emoji": "📖",
+      "name": "open book",
+      "alias": "open_book",
+      "group": "Objects",
+      "subgroup": "book-paper",
+      "codepoints": [
+        "1F4D6"
+      ]
+    },
+    {
+      "emoji": "📗",
+      "name": "green book",
+      "alias": "green_book",
+      "group": "Objects",
+      "subgroup": "book-paper",
+      "codepoints": [
+        "1F4D7"
+      ]
+    },
+    {
+      "emoji": "📘",
+      "name": "blue book",
+      "alias": "blue_book",
+      "group": "Objects",
+      "subgroup": "book-paper",
+      "codepoints": [
+        "1F4D8"
+      ]
+    },
+    {
+      "emoji": "📙",
+      "name": "orange book",
+      "alias": "orange_book",
+      "group": "Objects",
+      "subgroup": "book-paper",
+      "codepoints": [
+        "1F4D9"
+      ]
+    },
+    {
+      "emoji": "📚",
+      "name": "books",
+      "alias": "books",
+      "group": "Objects",
+      "subgroup": "book-paper",
+      "codepoints": [
+        "1F4DA"
+      ]
+    },
+    {
+      "emoji": "📓",
+      "name": "notebook",
+      "alias": "notebook",
+      "group": "Objects",
+      "subgroup": "book-paper",
+      "codepoints": [
+        "1F4D3"
+      ]
+    },
+    {
+      "emoji": "📒",
+      "name": "ledger",
+      "alias": "ledger",
+      "group": "Objects",
+      "subgroup": "book-paper",
+      "codepoints": [
+        "1F4D2"
+      ]
+    },
+    {
+      "emoji": "📃",
+      "name": "page with curl",
+      "alias": "page_with_curl",
+      "group": "Objects",
+      "subgroup": "book-paper",
+      "codepoints": [
+        "1F4C3"
+      ]
+    },
+    {
+      "emoji": "📜",
+      "name": "scroll",
+      "alias": "scroll",
+      "group": "Objects",
+      "subgroup": "book-paper",
+      "codepoints": [
+        "1F4DC"
+      ]
+    },
+    {
+      "emoji": "📄",
+      "name": "page facing up",
+      "alias": "page_facing_up",
+      "group": "Objects",
+      "subgroup": "book-paper",
+      "codepoints": [
+        "1F4C4"
+      ]
+    },
+    {
+      "emoji": "📰",
+      "name": "newspaper",
+      "alias": "newspaper",
+      "group": "Objects",
+      "subgroup": "book-paper",
+      "codepoints": [
+        "1F4F0"
+      ]
+    },
+    {
+      "emoji": "🗞️",
+      "name": "rolled-up newspaper",
+      "alias": "rolled_up_newspaper",
+      "group": "Objects",
+      "subgroup": "book-paper",
+      "codepoints": [
+        "1F5DE",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "📑",
+      "name": "bookmark tabs",
+      "alias": "bookmark_tabs",
+      "group": "Objects",
+      "subgroup": "book-paper",
+      "codepoints": [
+        "1F4D1"
+      ]
+    },
+    {
+      "emoji": "🔖",
+      "name": "bookmark",
+      "alias": "bookmark",
+      "group": "Objects",
+      "subgroup": "book-paper",
+      "codepoints": [
+        "1F516"
+      ]
+    },
+    {
+      "emoji": "🏷️",
+      "name": "label",
+      "alias": "label",
+      "group": "Objects",
+      "subgroup": "book-paper",
+      "codepoints": [
+        "1F3F7",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "💰",
+      "name": "money bag",
+      "alias": "money_bag",
+      "group": "Objects",
+      "subgroup": "money",
+      "codepoints": [
+        "1F4B0"
+      ]
+    },
+    {
+      "emoji": "🪙",
+      "name": "coin",
+      "alias": "coin",
+      "group": "Objects",
+      "subgroup": "money",
+      "codepoints": [
+        "1FA99"
+      ]
+    },
+    {
+      "emoji": "💴",
+      "name": "yen banknote",
+      "alias": "yen_banknote",
+      "group": "Objects",
+      "subgroup": "money",
+      "codepoints": [
+        "1F4B4"
+      ]
+    },
+    {
+      "emoji": "💵",
+      "name": "dollar banknote",
+      "alias": "dollar_banknote",
+      "group": "Objects",
+      "subgroup": "money",
+      "codepoints": [
+        "1F4B5"
+      ]
+    },
+    {
+      "emoji": "💶",
+      "name": "euro banknote",
+      "alias": "euro_banknote",
+      "group": "Objects",
+      "subgroup": "money",
+      "codepoints": [
+        "1F4B6"
+      ]
+    },
+    {
+      "emoji": "💷",
+      "name": "pound banknote",
+      "alias": "pound_banknote",
+      "group": "Objects",
+      "subgroup": "money",
+      "codepoints": [
+        "1F4B7"
+      ]
+    },
+    {
+      "emoji": "💸",
+      "name": "money with wings",
+      "alias": "money_with_wings",
+      "group": "Objects",
+      "subgroup": "money",
+      "codepoints": [
+        "1F4B8"
+      ]
+    },
+    {
+      "emoji": "💳",
+      "name": "credit card",
+      "alias": "credit_card",
+      "group": "Objects",
+      "subgroup": "money",
+      "codepoints": [
+        "1F4B3"
+      ]
+    },
+    {
+      "emoji": "🧾",
+      "name": "receipt",
+      "alias": "receipt",
+      "group": "Objects",
+      "subgroup": "money",
+      "codepoints": [
+        "1F9FE"
+      ]
+    },
+    {
+      "emoji": "💹",
+      "name": "chart increasing with yen",
+      "alias": "chart_increasing_with_yen",
+      "group": "Objects",
+      "subgroup": "money",
+      "codepoints": [
+        "1F4B9"
+      ]
+    },
+    {
+      "emoji": "✉️",
+      "name": "envelope",
+      "alias": "envelope",
+      "group": "Objects",
+      "subgroup": "mail",
+      "codepoints": [
+        "2709",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "📧",
+      "name": "e-mail",
+      "alias": "e_mail",
+      "group": "Objects",
+      "subgroup": "mail",
+      "codepoints": [
+        "1F4E7"
+      ]
+    },
+    {
+      "emoji": "📨",
+      "name": "incoming envelope",
+      "alias": "incoming_envelope",
+      "group": "Objects",
+      "subgroup": "mail",
+      "codepoints": [
+        "1F4E8"
+      ]
+    },
+    {
+      "emoji": "📩",
+      "name": "envelope with arrow",
+      "alias": "envelope_with_arrow",
+      "group": "Objects",
+      "subgroup": "mail",
+      "codepoints": [
+        "1F4E9"
+      ]
+    },
+    {
+      "emoji": "📤",
+      "name": "outbox tray",
+      "alias": "outbox_tray",
+      "group": "Objects",
+      "subgroup": "mail",
+      "codepoints": [
+        "1F4E4"
+      ]
+    },
+    {
+      "emoji": "📥",
+      "name": "inbox tray",
+      "alias": "inbox_tray",
+      "group": "Objects",
+      "subgroup": "mail",
+      "codepoints": [
+        "1F4E5"
+      ]
+    },
+    {
+      "emoji": "📦",
+      "name": "package",
+      "alias": "package",
+      "group": "Objects",
+      "subgroup": "mail",
+      "codepoints": [
+        "1F4E6"
+      ]
+    },
+    {
+      "emoji": "📫",
+      "name": "closed mailbox with raised flag",
+      "alias": "closed_mailbox_with_raised_flag",
+      "group": "Objects",
+      "subgroup": "mail",
+      "codepoints": [
+        "1F4EB"
+      ]
+    },
+    {
+      "emoji": "📪",
+      "name": "closed mailbox with lowered flag",
+      "alias": "closed_mailbox_with_lowered_flag",
+      "group": "Objects",
+      "subgroup": "mail",
+      "codepoints": [
+        "1F4EA"
+      ]
+    },
+    {
+      "emoji": "📬",
+      "name": "open mailbox with raised flag",
+      "alias": "open_mailbox_with_raised_flag",
+      "group": "Objects",
+      "subgroup": "mail",
+      "codepoints": [
+        "1F4EC"
+      ]
+    },
+    {
+      "emoji": "📭",
+      "name": "open mailbox with lowered flag",
+      "alias": "open_mailbox_with_lowered_flag",
+      "group": "Objects",
+      "subgroup": "mail",
+      "codepoints": [
+        "1F4ED"
+      ]
+    },
+    {
+      "emoji": "📮",
+      "name": "postbox",
+      "alias": "postbox",
+      "group": "Objects",
+      "subgroup": "mail",
+      "codepoints": [
+        "1F4EE"
+      ]
+    },
+    {
+      "emoji": "🗳️",
+      "name": "ballot box with ballot",
+      "alias": "ballot_box_with_ballot",
+      "group": "Objects",
+      "subgroup": "mail",
+      "codepoints": [
+        "1F5F3",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "✏️",
+      "name": "pencil",
+      "alias": "pencil",
+      "group": "Objects",
+      "subgroup": "writing",
+      "codepoints": [
+        "270F",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "✒️",
+      "name": "black nib",
+      "alias": "black_nib",
+      "group": "Objects",
+      "subgroup": "writing",
+      "codepoints": [
+        "2712",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🖋️",
+      "name": "fountain pen",
+      "alias": "fountain_pen",
+      "group": "Objects",
+      "subgroup": "writing",
+      "codepoints": [
+        "1F58B",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🖊️",
+      "name": "pen",
+      "alias": "pen",
+      "group": "Objects",
+      "subgroup": "writing",
+      "codepoints": [
+        "1F58A",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🖌️",
+      "name": "paintbrush",
+      "alias": "paintbrush",
+      "group": "Objects",
+      "subgroup": "writing",
+      "codepoints": [
+        "1F58C",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🖍️",
+      "name": "crayon",
+      "alias": "crayon",
+      "group": "Objects",
+      "subgroup": "writing",
+      "codepoints": [
+        "1F58D",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "📝",
+      "name": "memo",
+      "alias": "memo",
+      "group": "Objects",
+      "subgroup": "writing",
+      "codepoints": [
+        "1F4DD"
+      ]
+    },
+    {
+      "emoji": "💼",
+      "name": "briefcase",
+      "alias": "briefcase",
+      "group": "Objects",
+      "subgroup": "office",
+      "codepoints": [
+        "1F4BC"
+      ]
+    },
+    {
+      "emoji": "📁",
+      "name": "file folder",
+      "alias": "file_folder",
+      "group": "Objects",
+      "subgroup": "office",
+      "codepoints": [
+        "1F4C1"
+      ]
+    },
+    {
+      "emoji": "📂",
+      "name": "open file folder",
+      "alias": "open_file_folder",
+      "group": "Objects",
+      "subgroup": "office",
+      "codepoints": [
+        "1F4C2"
+      ]
+    },
+    {
+      "emoji": "🗂️",
+      "name": "card index dividers",
+      "alias": "card_index_dividers",
+      "group": "Objects",
+      "subgroup": "office",
+      "codepoints": [
+        "1F5C2",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "📅",
+      "name": "calendar",
+      "alias": "calendar",
+      "group": "Objects",
+      "subgroup": "office",
+      "codepoints": [
+        "1F4C5"
+      ]
+    },
+    {
+      "emoji": "📆",
+      "name": "tear-off calendar",
+      "alias": "tear_off_calendar",
+      "group": "Objects",
+      "subgroup": "office",
+      "codepoints": [
+        "1F4C6"
+      ]
+    },
+    {
+      "emoji": "🗒️",
+      "name": "spiral notepad",
+      "alias": "spiral_notepad",
+      "group": "Objects",
+      "subgroup": "office",
+      "codepoints": [
+        "1F5D2",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🗓️",
+      "name": "spiral calendar",
+      "alias": "spiral_calendar",
+      "group": "Objects",
+      "subgroup": "office",
+      "codepoints": [
+        "1F5D3",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "📇",
+      "name": "card index",
+      "alias": "card_index",
+      "group": "Objects",
+      "subgroup": "office",
+      "codepoints": [
+        "1F4C7"
+      ]
+    },
+    {
+      "emoji": "📈",
+      "name": "chart increasing",
+      "alias": "chart_increasing",
+      "group": "Objects",
+      "subgroup": "office",
+      "codepoints": [
+        "1F4C8"
+      ]
+    },
+    {
+      "emoji": "📉",
+      "name": "chart decreasing",
+      "alias": "chart_decreasing",
+      "group": "Objects",
+      "subgroup": "office",
+      "codepoints": [
+        "1F4C9"
+      ]
+    },
+    {
+      "emoji": "📊",
+      "name": "bar chart",
+      "alias": "bar_chart",
+      "group": "Objects",
+      "subgroup": "office",
+      "codepoints": [
+        "1F4CA"
+      ]
+    },
+    {
+      "emoji": "📋",
+      "name": "clipboard",
+      "alias": "clipboard",
+      "group": "Objects",
+      "subgroup": "office",
+      "codepoints": [
+        "1F4CB"
+      ]
+    },
+    {
+      "emoji": "📌",
+      "name": "pushpin",
+      "alias": "pushpin",
+      "group": "Objects",
+      "subgroup": "office",
+      "codepoints": [
+        "1F4CC"
+      ]
+    },
+    {
+      "emoji": "📍",
+      "name": "round pushpin",
+      "alias": "round_pushpin",
+      "group": "Objects",
+      "subgroup": "office",
+      "codepoints": [
+        "1F4CD"
+      ]
+    },
+    {
+      "emoji": "📎",
+      "name": "paperclip",
+      "alias": "paperclip",
+      "group": "Objects",
+      "subgroup": "office",
+      "codepoints": [
+        "1F4CE"
+      ]
+    },
+    {
+      "emoji": "🖇️",
+      "name": "linked paperclips",
+      "alias": "linked_paperclips",
+      "group": "Objects",
+      "subgroup": "office",
+      "codepoints": [
+        "1F587",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "📏",
+      "name": "straight ruler",
+      "alias": "straight_ruler",
+      "group": "Objects",
+      "subgroup": "office",
+      "codepoints": [
+        "1F4CF"
+      ]
+    },
+    {
+      "emoji": "📐",
+      "name": "triangular ruler",
+      "alias": "triangular_ruler",
+      "group": "Objects",
+      "subgroup": "office",
+      "codepoints": [
+        "1F4D0"
+      ]
+    },
+    {
+      "emoji": "✂️",
+      "name": "scissors",
+      "alias": "scissors",
+      "group": "Objects",
+      "subgroup": "office",
+      "codepoints": [
+        "2702",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🗃️",
+      "name": "card file box",
+      "alias": "card_file_box",
+      "group": "Objects",
+      "subgroup": "office",
+      "codepoints": [
+        "1F5C3",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🗄️",
+      "name": "file cabinet",
+      "alias": "file_cabinet",
+      "group": "Objects",
+      "subgroup": "office",
+      "codepoints": [
+        "1F5C4",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🗑️",
+      "name": "wastebasket",
+      "alias": "wastebasket",
+      "group": "Objects",
+      "subgroup": "office",
+      "codepoints": [
+        "1F5D1",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🔒",
+      "name": "locked",
+      "alias": "locked",
+      "group": "Objects",
+      "subgroup": "lock",
+      "codepoints": [
+        "1F512"
+      ]
+    },
+    {
+      "emoji": "🔓",
+      "name": "unlocked",
+      "alias": "unlocked",
+      "group": "Objects",
+      "subgroup": "lock",
+      "codepoints": [
+        "1F513"
+      ]
+    },
+    {
+      "emoji": "🔏",
+      "name": "locked with pen",
+      "alias": "locked_with_pen",
+      "group": "Objects",
+      "subgroup": "lock",
+      "codepoints": [
+        "1F50F"
+      ]
+    },
+    {
+      "emoji": "🔐",
+      "name": "locked with key",
+      "alias": "locked_with_key",
+      "group": "Objects",
+      "subgroup": "lock",
+      "codepoints": [
+        "1F510"
+      ]
+    },
+    {
+      "emoji": "🔑",
+      "name": "key",
+      "alias": "key",
+      "group": "Objects",
+      "subgroup": "lock",
+      "codepoints": [
+        "1F511"
+      ]
+    },
+    {
+      "emoji": "🗝️",
+      "name": "old key",
+      "alias": "old_key",
+      "group": "Objects",
+      "subgroup": "lock",
+      "codepoints": [
+        "1F5DD",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🔨",
+      "name": "hammer",
+      "alias": "hammer",
+      "group": "Objects",
+      "subgroup": "tool",
+      "codepoints": [
+        "1F528"
+      ]
+    },
+    {
+      "emoji": "🪓",
+      "name": "axe",
+      "alias": "axe",
+      "group": "Objects",
+      "subgroup": "tool",
+      "codepoints": [
+        "1FA93"
+      ]
+    },
+    {
+      "emoji": "⛏️",
+      "name": "pick",
+      "alias": "pick",
+      "group": "Objects",
+      "subgroup": "tool",
+      "codepoints": [
+        "26CF",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "⚒️",
+      "name": "hammer and pick",
+      "alias": "hammer_and_pick",
+      "group": "Objects",
+      "subgroup": "tool",
+      "codepoints": [
+        "2692",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🛠️",
+      "name": "hammer and wrench",
+      "alias": "hammer_and_wrench",
+      "group": "Objects",
+      "subgroup": "tool",
+      "codepoints": [
+        "1F6E0",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🗡️",
+      "name": "dagger",
+      "alias": "dagger",
+      "group": "Objects",
+      "subgroup": "tool",
+      "codepoints": [
+        "1F5E1",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "⚔️",
+      "name": "crossed swords",
+      "alias": "crossed_swords",
+      "group": "Objects",
+      "subgroup": "tool",
+      "codepoints": [
+        "2694",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "💣",
+      "name": "bomb",
+      "alias": "bomb",
+      "group": "Objects",
+      "subgroup": "tool",
+      "codepoints": [
+        "1F4A3"
+      ]
+    },
+    {
+      "emoji": "🪃",
+      "name": "boomerang",
+      "alias": "boomerang",
+      "group": "Objects",
+      "subgroup": "tool",
+      "codepoints": [
+        "1FA83"
+      ]
+    },
+    {
+      "emoji": "🏹",
+      "name": "bow and arrow",
+      "alias": "bow_and_arrow",
+      "group": "Objects",
+      "subgroup": "tool",
+      "codepoints": [
+        "1F3F9"
+      ]
+    },
+    {
+      "emoji": "🛡️",
+      "name": "shield",
+      "alias": "shield",
+      "group": "Objects",
+      "subgroup": "tool",
+      "codepoints": [
+        "1F6E1",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🪚",
+      "name": "carpentry saw",
+      "alias": "carpentry_saw",
+      "group": "Objects",
+      "subgroup": "tool",
+      "codepoints": [
+        "1FA9A"
+      ]
+    },
+    {
+      "emoji": "🔧",
+      "name": "wrench",
+      "alias": "wrench",
+      "group": "Objects",
+      "subgroup": "tool",
+      "codepoints": [
+        "1F527"
+      ]
+    },
+    {
+      "emoji": "🪛",
+      "name": "screwdriver",
+      "alias": "screwdriver",
+      "group": "Objects",
+      "subgroup": "tool",
+      "codepoints": [
+        "1FA9B"
+      ]
+    },
+    {
+      "emoji": "🔩",
+      "name": "nut and bolt",
+      "alias": "nut_and_bolt",
+      "group": "Objects",
+      "subgroup": "tool",
+      "codepoints": [
+        "1F529"
+      ]
+    },
+    {
+      "emoji": "⚙️",
+      "name": "gear",
+      "alias": "gear",
+      "group": "Objects",
+      "subgroup": "tool",
+      "codepoints": [
+        "2699",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🗜️",
+      "name": "clamp",
+      "alias": "clamp",
+      "group": "Objects",
+      "subgroup": "tool",
+      "codepoints": [
+        "1F5DC",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "⚖️",
+      "name": "balance scale",
+      "alias": "balance_scale",
+      "group": "Objects",
+      "subgroup": "tool",
+      "codepoints": [
+        "2696",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🦯",
+      "name": "white cane",
+      "alias": "white_cane",
+      "group": "Objects",
+      "subgroup": "tool",
+      "codepoints": [
+        "1F9AF"
+      ]
+    },
+    {
+      "emoji": "🔗",
+      "name": "link",
+      "alias": "link",
+      "group": "Objects",
+      "subgroup": "tool",
+      "codepoints": [
+        "1F517"
+      ]
+    },
+    {
+      "emoji": "⛓️‍💥",
+      "name": "broken chain",
+      "alias": "broken_chain",
+      "group": "Objects",
+      "subgroup": "tool",
+      "codepoints": [
+        "26D3",
+        "FE0F",
+        "200D",
+        "1F4A5"
+      ]
+    },
+    {
+      "emoji": "⛓️",
+      "name": "chains",
+      "alias": "chains",
+      "group": "Objects",
+      "subgroup": "tool",
+      "codepoints": [
+        "26D3",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🪝",
+      "name": "hook",
+      "alias": "hook",
+      "group": "Objects",
+      "subgroup": "tool",
+      "codepoints": [
+        "1FA9D"
+      ]
+    },
+    {
+      "emoji": "🧰",
+      "name": "toolbox",
+      "alias": "toolbox",
+      "group": "Objects",
+      "subgroup": "tool",
+      "codepoints": [
+        "1F9F0"
+      ]
+    },
+    {
+      "emoji": "🧲",
+      "name": "magnet",
+      "alias": "magnet",
+      "group": "Objects",
+      "subgroup": "tool",
+      "codepoints": [
+        "1F9F2"
+      ]
+    },
+    {
+      "emoji": "🪜",
+      "name": "ladder",
+      "alias": "ladder",
+      "group": "Objects",
+      "subgroup": "tool",
+      "codepoints": [
+        "1FA9C"
+      ]
+    },
+    {
+      "emoji": "🪏",
+      "name": "shovel",
+      "alias": "shovel",
+      "group": "Objects",
+      "subgroup": "tool",
+      "codepoints": [
+        "1FA8F"
+      ]
+    },
+    {
+      "emoji": "⚗️",
+      "name": "alembic",
+      "alias": "alembic",
+      "group": "Objects",
+      "subgroup": "science",
+      "codepoints": [
+        "2697",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🧪",
+      "name": "test tube",
+      "alias": "test_tube",
+      "group": "Objects",
+      "subgroup": "science",
+      "codepoints": [
+        "1F9EA"
+      ]
+    },
+    {
+      "emoji": "🧫",
+      "name": "petri dish",
+      "alias": "petri_dish",
+      "group": "Objects",
+      "subgroup": "science",
+      "codepoints": [
+        "1F9EB"
+      ]
+    },
+    {
+      "emoji": "🧬",
+      "name": "dna",
+      "alias": "dna",
+      "group": "Objects",
+      "subgroup": "science",
+      "codepoints": [
+        "1F9EC"
+      ]
+    },
+    {
+      "emoji": "🔬",
+      "name": "microscope",
+      "alias": "microscope",
+      "group": "Objects",
+      "subgroup": "science",
+      "codepoints": [
+        "1F52C"
+      ]
+    },
+    {
+      "emoji": "🔭",
+      "name": "telescope",
+      "alias": "telescope",
+      "group": "Objects",
+      "subgroup": "science",
+      "codepoints": [
+        "1F52D"
+      ]
+    },
+    {
+      "emoji": "📡",
+      "name": "satellite antenna",
+      "alias": "satellite_antenna",
+      "group": "Objects",
+      "subgroup": "science",
+      "codepoints": [
+        "1F4E1"
+      ]
+    },
+    {
+      "emoji": "💉",
+      "name": "syringe",
+      "alias": "syringe",
+      "group": "Objects",
+      "subgroup": "medical",
+      "codepoints": [
+        "1F489"
+      ]
+    },
+    {
+      "emoji": "🩸",
+      "name": "drop of blood",
+      "alias": "drop_of_blood",
+      "group": "Objects",
+      "subgroup": "medical",
+      "codepoints": [
+        "1FA78"
+      ]
+    },
+    {
+      "emoji": "💊",
+      "name": "pill",
+      "alias": "pill",
+      "group": "Objects",
+      "subgroup": "medical",
+      "codepoints": [
+        "1F48A"
+      ]
+    },
+    {
+      "emoji": "🩹",
+      "name": "adhesive bandage",
+      "alias": "adhesive_bandage",
+      "group": "Objects",
+      "subgroup": "medical",
+      "codepoints": [
+        "1FA79"
+      ]
+    },
+    {
+      "emoji": "🩼",
+      "name": "crutch",
+      "alias": "crutch",
+      "group": "Objects",
+      "subgroup": "medical",
+      "codepoints": [
+        "1FA7C"
+      ]
+    },
+    {
+      "emoji": "🩺",
+      "name": "stethoscope",
+      "alias": "stethoscope",
+      "group": "Objects",
+      "subgroup": "medical",
+      "codepoints": [
+        "1FA7A"
+      ]
+    },
+    {
+      "emoji": "🩻",
+      "name": "x-ray",
+      "alias": "x_ray",
+      "group": "Objects",
+      "subgroup": "medical",
+      "codepoints": [
+        "1FA7B"
+      ]
+    },
+    {
+      "emoji": "🚪",
+      "name": "door",
+      "alias": "door",
+      "group": "Objects",
+      "subgroup": "household",
+      "codepoints": [
+        "1F6AA"
+      ]
+    },
+    {
+      "emoji": "🛗",
+      "name": "elevator",
+      "alias": "elevator",
+      "group": "Objects",
+      "subgroup": "household",
+      "codepoints": [
+        "1F6D7"
+      ]
+    },
+    {
+      "emoji": "🪞",
+      "name": "mirror",
+      "alias": "mirror",
+      "group": "Objects",
+      "subgroup": "household",
+      "codepoints": [
+        "1FA9E"
+      ]
+    },
+    {
+      "emoji": "🪟",
+      "name": "window",
+      "alias": "window",
+      "group": "Objects",
+      "subgroup": "household",
+      "codepoints": [
+        "1FA9F"
+      ]
+    },
+    {
+      "emoji": "🛏️",
+      "name": "bed",
+      "alias": "bed",
+      "group": "Objects",
+      "subgroup": "household",
+      "codepoints": [
+        "1F6CF",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🛋️",
+      "name": "couch and lamp",
+      "alias": "couch_and_lamp",
+      "group": "Objects",
+      "subgroup": "household",
+      "codepoints": [
+        "1F6CB",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🪑",
+      "name": "chair",
+      "alias": "chair",
+      "group": "Objects",
+      "subgroup": "household",
+      "codepoints": [
+        "1FA91"
+      ]
+    },
+    {
+      "emoji": "🚽",
+      "name": "toilet",
+      "alias": "toilet",
+      "group": "Objects",
+      "subgroup": "household",
+      "codepoints": [
+        "1F6BD"
+      ]
+    },
+    {
+      "emoji": "🪠",
+      "name": "plunger",
+      "alias": "plunger",
+      "group": "Objects",
+      "subgroup": "household",
+      "codepoints": [
+        "1FAA0"
+      ]
+    },
+    {
+      "emoji": "🚿",
+      "name": "shower",
+      "alias": "shower",
+      "group": "Objects",
+      "subgroup": "household",
+      "codepoints": [
+        "1F6BF"
+      ]
+    },
+    {
+      "emoji": "🛁",
+      "name": "bathtub",
+      "alias": "bathtub",
+      "group": "Objects",
+      "subgroup": "household",
+      "codepoints": [
+        "1F6C1"
+      ]
+    },
+    {
+      "emoji": "🪤",
+      "name": "mouse trap",
+      "alias": "mouse_trap",
+      "group": "Objects",
+      "subgroup": "household",
+      "codepoints": [
+        "1FAA4"
+      ]
+    },
+    {
+      "emoji": "🪒",
+      "name": "razor",
+      "alias": "razor",
+      "group": "Objects",
+      "subgroup": "household",
+      "codepoints": [
+        "1FA92"
+      ]
+    },
+    {
+      "emoji": "🧴",
+      "name": "lotion bottle",
+      "alias": "lotion_bottle",
+      "group": "Objects",
+      "subgroup": "household",
+      "codepoints": [
+        "1F9F4"
+      ]
+    },
+    {
+      "emoji": "🧷",
+      "name": "safety pin",
+      "alias": "safety_pin",
+      "group": "Objects",
+      "subgroup": "household",
+      "codepoints": [
+        "1F9F7"
+      ]
+    },
+    {
+      "emoji": "🧹",
+      "name": "broom",
+      "alias": "broom",
+      "group": "Objects",
+      "subgroup": "household",
+      "codepoints": [
+        "1F9F9"
+      ]
+    },
+    {
+      "emoji": "🧺",
+      "name": "basket",
+      "alias": "basket",
+      "group": "Objects",
+      "subgroup": "household",
+      "codepoints": [
+        "1F9FA"
+      ]
+    },
+    {
+      "emoji": "🧻",
+      "name": "roll of paper",
+      "alias": "roll_of_paper",
+      "group": "Objects",
+      "subgroup": "household",
+      "codepoints": [
+        "1F9FB"
+      ]
+    },
+    {
+      "emoji": "🪣",
+      "name": "bucket",
+      "alias": "bucket",
+      "group": "Objects",
+      "subgroup": "household",
+      "codepoints": [
+        "1FAA3"
+      ]
+    },
+    {
+      "emoji": "🧼",
+      "name": "soap",
+      "alias": "soap",
+      "group": "Objects",
+      "subgroup": "household",
+      "codepoints": [
+        "1F9FC"
+      ]
+    },
+    {
+      "emoji": "🫧",
+      "name": "bubbles",
+      "alias": "bubbles",
+      "group": "Objects",
+      "subgroup": "household",
+      "codepoints": [
+        "1FAE7"
+      ]
+    },
+    {
+      "emoji": "🪥",
+      "name": "toothbrush",
+      "alias": "toothbrush",
+      "group": "Objects",
+      "subgroup": "household",
+      "codepoints": [
+        "1FAA5"
+      ]
+    },
+    {
+      "emoji": "🧽",
+      "name": "sponge",
+      "alias": "sponge",
+      "group": "Objects",
+      "subgroup": "household",
+      "codepoints": [
+        "1F9FD"
+      ]
+    },
+    {
+      "emoji": "🧯",
+      "name": "fire extinguisher",
+      "alias": "fire_extinguisher",
+      "group": "Objects",
+      "subgroup": "household",
+      "codepoints": [
+        "1F9EF"
+      ]
+    },
+    {
+      "emoji": "🛒",
+      "name": "shopping cart",
+      "alias": "shopping_cart",
+      "group": "Objects",
+      "subgroup": "household",
+      "codepoints": [
+        "1F6D2"
+      ]
+    },
+    {
+      "emoji": "🚬",
+      "name": "cigarette",
+      "alias": "cigarette",
+      "group": "Objects",
+      "subgroup": "other-object",
+      "codepoints": [
+        "1F6AC"
+      ]
+    },
+    {
+      "emoji": "⚰️",
+      "name": "coffin",
+      "alias": "coffin",
+      "group": "Objects",
+      "subgroup": "other-object",
+      "codepoints": [
+        "26B0",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🪦",
+      "name": "headstone",
+      "alias": "headstone",
+      "group": "Objects",
+      "subgroup": "other-object",
+      "codepoints": [
+        "1FAA6"
+      ]
+    },
+    {
+      "emoji": "⚱️",
+      "name": "funeral urn",
+      "alias": "funeral_urn",
+      "group": "Objects",
+      "subgroup": "other-object",
+      "codepoints": [
+        "26B1",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🧿",
+      "name": "nazar amulet",
+      "alias": "nazar_amulet",
+      "group": "Objects",
+      "subgroup": "other-object",
+      "codepoints": [
+        "1F9FF"
+      ]
+    },
+    {
+      "emoji": "🪬",
+      "name": "hamsa",
+      "alias": "hamsa",
+      "group": "Objects",
+      "subgroup": "other-object",
+      "codepoints": [
+        "1FAAC"
+      ]
+    },
+    {
+      "emoji": "🗿",
+      "name": "moai",
+      "alias": "moai",
+      "group": "Objects",
+      "subgroup": "other-object",
+      "codepoints": [
+        "1F5FF"
+      ]
+    },
+    {
+      "emoji": "🪧",
+      "name": "placard",
+      "alias": "placard",
+      "group": "Objects",
+      "subgroup": "other-object",
+      "codepoints": [
+        "1FAA7"
+      ]
+    },
+    {
+      "emoji": "🪪",
+      "name": "identification card",
+      "alias": "identification_card",
+      "group": "Objects",
+      "subgroup": "other-object",
+      "codepoints": [
+        "1FAAA"
+      ]
+    },
+    {
+      "emoji": "🏧",
+      "name": "ATM sign",
+      "alias": "atm_sign",
+      "group": "Symbols",
+      "subgroup": "transport-sign",
+      "codepoints": [
+        "1F3E7"
+      ]
+    },
+    {
+      "emoji": "🚮",
+      "name": "litter in bin sign",
+      "alias": "litter_in_bin_sign",
+      "group": "Symbols",
+      "subgroup": "transport-sign",
+      "codepoints": [
+        "1F6AE"
+      ]
+    },
+    {
+      "emoji": "🚰",
+      "name": "potable water",
+      "alias": "potable_water",
+      "group": "Symbols",
+      "subgroup": "transport-sign",
+      "codepoints": [
+        "1F6B0"
+      ]
+    },
+    {
+      "emoji": "♿",
+      "name": "wheelchair symbol",
+      "alias": "wheelchair_symbol",
+      "group": "Symbols",
+      "subgroup": "transport-sign",
+      "codepoints": [
+        "267F"
+      ]
+    },
+    {
+      "emoji": "🚹",
+      "name": "men’s room",
+      "alias": "men_s_room",
+      "group": "Symbols",
+      "subgroup": "transport-sign",
+      "codepoints": [
+        "1F6B9"
+      ]
+    },
+    {
+      "emoji": "🚺",
+      "name": "women’s room",
+      "alias": "women_s_room",
+      "group": "Symbols",
+      "subgroup": "transport-sign",
+      "codepoints": [
+        "1F6BA"
+      ]
+    },
+    {
+      "emoji": "🚻",
+      "name": "restroom",
+      "alias": "restroom",
+      "group": "Symbols",
+      "subgroup": "transport-sign",
+      "codepoints": [
+        "1F6BB"
+      ]
+    },
+    {
+      "emoji": "🚼",
+      "name": "baby symbol",
+      "alias": "baby_symbol",
+      "group": "Symbols",
+      "subgroup": "transport-sign",
+      "codepoints": [
+        "1F6BC"
+      ]
+    },
+    {
+      "emoji": "🚾",
+      "name": "water closet",
+      "alias": "water_closet",
+      "group": "Symbols",
+      "subgroup": "transport-sign",
+      "codepoints": [
+        "1F6BE"
+      ]
+    },
+    {
+      "emoji": "🛂",
+      "name": "passport control",
+      "alias": "passport_control",
+      "group": "Symbols",
+      "subgroup": "transport-sign",
+      "codepoints": [
+        "1F6C2"
+      ]
+    },
+    {
+      "emoji": "🛃",
+      "name": "customs",
+      "alias": "customs",
+      "group": "Symbols",
+      "subgroup": "transport-sign",
+      "codepoints": [
+        "1F6C3"
+      ]
+    },
+    {
+      "emoji": "🛄",
+      "name": "baggage claim",
+      "alias": "baggage_claim",
+      "group": "Symbols",
+      "subgroup": "transport-sign",
+      "codepoints": [
+        "1F6C4"
+      ]
+    },
+    {
+      "emoji": "🛅",
+      "name": "left luggage",
+      "alias": "left_luggage",
+      "group": "Symbols",
+      "subgroup": "transport-sign",
+      "codepoints": [
+        "1F6C5"
+      ]
+    },
+    {
+      "emoji": "⚠️",
+      "name": "warning",
+      "alias": "warning",
+      "group": "Symbols",
+      "subgroup": "warning",
+      "codepoints": [
+        "26A0",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🚸",
+      "name": "children crossing",
+      "alias": "children_crossing",
+      "group": "Symbols",
+      "subgroup": "warning",
+      "codepoints": [
+        "1F6B8"
+      ]
+    },
+    {
+      "emoji": "⛔",
+      "name": "no entry",
+      "alias": "no_entry",
+      "group": "Symbols",
+      "subgroup": "warning",
+      "codepoints": [
+        "26D4"
+      ]
+    },
+    {
+      "emoji": "🚫",
+      "name": "prohibited",
+      "alias": "prohibited",
+      "group": "Symbols",
+      "subgroup": "warning",
+      "codepoints": [
+        "1F6AB"
+      ]
+    },
+    {
+      "emoji": "🚳",
+      "name": "no bicycles",
+      "alias": "no_bicycles",
+      "group": "Symbols",
+      "subgroup": "warning",
+      "codepoints": [
+        "1F6B3"
+      ]
+    },
+    {
+      "emoji": "🚭",
+      "name": "no smoking",
+      "alias": "no_smoking",
+      "group": "Symbols",
+      "subgroup": "warning",
+      "codepoints": [
+        "1F6AD"
+      ]
+    },
+    {
+      "emoji": "🚯",
+      "name": "no littering",
+      "alias": "no_littering",
+      "group": "Symbols",
+      "subgroup": "warning",
+      "codepoints": [
+        "1F6AF"
+      ]
+    },
+    {
+      "emoji": "🚱",
+      "name": "non-potable water",
+      "alias": "non_potable_water",
+      "group": "Symbols",
+      "subgroup": "warning",
+      "codepoints": [
+        "1F6B1"
+      ]
+    },
+    {
+      "emoji": "🚷",
+      "name": "no pedestrians",
+      "alias": "no_pedestrians",
+      "group": "Symbols",
+      "subgroup": "warning",
+      "codepoints": [
+        "1F6B7"
+      ]
+    },
+    {
+      "emoji": "📵",
+      "name": "no mobile phones",
+      "alias": "no_mobile_phones",
+      "group": "Symbols",
+      "subgroup": "warning",
+      "codepoints": [
+        "1F4F5"
+      ]
+    },
+    {
+      "emoji": "🔞",
+      "name": "no one under eighteen",
+      "alias": "no_one_under_eighteen",
+      "group": "Symbols",
+      "subgroup": "warning",
+      "codepoints": [
+        "1F51E"
+      ]
+    },
+    {
+      "emoji": "☢️",
+      "name": "radioactive",
+      "alias": "radioactive",
+      "group": "Symbols",
+      "subgroup": "warning",
+      "codepoints": [
+        "2622",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "☣️",
+      "name": "biohazard",
+      "alias": "biohazard",
+      "group": "Symbols",
+      "subgroup": "warning",
+      "codepoints": [
+        "2623",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "⬆️",
+      "name": "up arrow",
+      "alias": "up_arrow",
+      "group": "Symbols",
+      "subgroup": "arrow",
+      "codepoints": [
+        "2B06",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "↗️",
+      "name": "up-right arrow",
+      "alias": "up_right_arrow",
+      "group": "Symbols",
+      "subgroup": "arrow",
+      "codepoints": [
+        "2197",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "➡️",
+      "name": "right arrow",
+      "alias": "right_arrow",
+      "group": "Symbols",
+      "subgroup": "arrow",
+      "codepoints": [
+        "27A1",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "↘️",
+      "name": "down-right arrow",
+      "alias": "down_right_arrow",
+      "group": "Symbols",
+      "subgroup": "arrow",
+      "codepoints": [
+        "2198",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "⬇️",
+      "name": "down arrow",
+      "alias": "down_arrow",
+      "group": "Symbols",
+      "subgroup": "arrow",
+      "codepoints": [
+        "2B07",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "↙️",
+      "name": "down-left arrow",
+      "alias": "down_left_arrow",
+      "group": "Symbols",
+      "subgroup": "arrow",
+      "codepoints": [
+        "2199",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "⬅️",
+      "name": "left arrow",
+      "alias": "left_arrow",
+      "group": "Symbols",
+      "subgroup": "arrow",
+      "codepoints": [
+        "2B05",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "↖️",
+      "name": "up-left arrow",
+      "alias": "up_left_arrow",
+      "group": "Symbols",
+      "subgroup": "arrow",
+      "codepoints": [
+        "2196",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "↕️",
+      "name": "up-down arrow",
+      "alias": "up_down_arrow",
+      "group": "Symbols",
+      "subgroup": "arrow",
+      "codepoints": [
+        "2195",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "↔️",
+      "name": "left-right arrow",
+      "alias": "left_right_arrow",
+      "group": "Symbols",
+      "subgroup": "arrow",
+      "codepoints": [
+        "2194",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "↩️",
+      "name": "right arrow curving left",
+      "alias": "right_arrow_curving_left",
+      "group": "Symbols",
+      "subgroup": "arrow",
+      "codepoints": [
+        "21A9",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "↪️",
+      "name": "left arrow curving right",
+      "alias": "left_arrow_curving_right",
+      "group": "Symbols",
+      "subgroup": "arrow",
+      "codepoints": [
+        "21AA",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "⤴️",
+      "name": "right arrow curving up",
+      "alias": "right_arrow_curving_up",
+      "group": "Symbols",
+      "subgroup": "arrow",
+      "codepoints": [
+        "2934",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "⤵️",
+      "name": "right arrow curving down",
+      "alias": "right_arrow_curving_down",
+      "group": "Symbols",
+      "subgroup": "arrow",
+      "codepoints": [
+        "2935",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🔃",
+      "name": "clockwise vertical arrows",
+      "alias": "clockwise_vertical_arrows",
+      "group": "Symbols",
+      "subgroup": "arrow",
+      "codepoints": [
+        "1F503"
+      ]
+    },
+    {
+      "emoji": "🔄",
+      "name": "counterclockwise arrows button",
+      "alias": "counterclockwise_arrows_button",
+      "group": "Symbols",
+      "subgroup": "arrow",
+      "codepoints": [
+        "1F504"
+      ]
+    },
+    {
+      "emoji": "🔙",
+      "name": "BACK arrow",
+      "alias": "back_arrow",
+      "group": "Symbols",
+      "subgroup": "arrow",
+      "codepoints": [
+        "1F519"
+      ]
+    },
+    {
+      "emoji": "🔚",
+      "name": "END arrow",
+      "alias": "end_arrow",
+      "group": "Symbols",
+      "subgroup": "arrow",
+      "codepoints": [
+        "1F51A"
+      ]
+    },
+    {
+      "emoji": "🔛",
+      "name": "ON! arrow",
+      "alias": "on_arrow",
+      "group": "Symbols",
+      "subgroup": "arrow",
+      "codepoints": [
+        "1F51B"
+      ]
+    },
+    {
+      "emoji": "🔜",
+      "name": "SOON arrow",
+      "alias": "soon_arrow",
+      "group": "Symbols",
+      "subgroup": "arrow",
+      "codepoints": [
+        "1F51C"
+      ]
+    },
+    {
+      "emoji": "🔝",
+      "name": "TOP arrow",
+      "alias": "top_arrow",
+      "group": "Symbols",
+      "subgroup": "arrow",
+      "codepoints": [
+        "1F51D"
+      ]
+    },
+    {
+      "emoji": "🛐",
+      "name": "place of worship",
+      "alias": "place_of_worship",
+      "group": "Symbols",
+      "subgroup": "religion",
+      "codepoints": [
+        "1F6D0"
+      ]
+    },
+    {
+      "emoji": "⚛️",
+      "name": "atom symbol",
+      "alias": "atom_symbol",
+      "group": "Symbols",
+      "subgroup": "religion",
+      "codepoints": [
+        "269B",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🕉️",
+      "name": "om",
+      "alias": "om",
+      "group": "Symbols",
+      "subgroup": "religion",
+      "codepoints": [
+        "1F549",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "✡️",
+      "name": "star of David",
+      "alias": "star_of_david",
+      "group": "Symbols",
+      "subgroup": "religion",
+      "codepoints": [
+        "2721",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "☸️",
+      "name": "wheel of dharma",
+      "alias": "wheel_of_dharma",
+      "group": "Symbols",
+      "subgroup": "religion",
+      "codepoints": [
+        "2638",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "☯️",
+      "name": "yin yang",
+      "alias": "yin_yang",
+      "group": "Symbols",
+      "subgroup": "religion",
+      "codepoints": [
+        "262F",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "✝️",
+      "name": "latin cross",
+      "alias": "latin_cross",
+      "group": "Symbols",
+      "subgroup": "religion",
+      "codepoints": [
+        "271D",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "☦️",
+      "name": "orthodox cross",
+      "alias": "orthodox_cross",
+      "group": "Symbols",
+      "subgroup": "religion",
+      "codepoints": [
+        "2626",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "☪️",
+      "name": "star and crescent",
+      "alias": "star_and_crescent",
+      "group": "Symbols",
+      "subgroup": "religion",
+      "codepoints": [
+        "262A",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "☮️",
+      "name": "peace symbol",
+      "alias": "peace_symbol",
+      "group": "Symbols",
+      "subgroup": "religion",
+      "codepoints": [
+        "262E",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🕎",
+      "name": "menorah",
+      "alias": "menorah",
+      "group": "Symbols",
+      "subgroup": "religion",
+      "codepoints": [
+        "1F54E"
+      ]
+    },
+    {
+      "emoji": "🔯",
+      "name": "dotted six-pointed star",
+      "alias": "dotted_six_pointed_star",
+      "group": "Symbols",
+      "subgroup": "religion",
+      "codepoints": [
+        "1F52F"
+      ]
+    },
+    {
+      "emoji": "🪯",
+      "name": "khanda",
+      "alias": "khanda",
+      "group": "Symbols",
+      "subgroup": "religion",
+      "codepoints": [
+        "1FAAF"
+      ]
+    },
+    {
+      "emoji": "♈",
+      "name": "Aries",
+      "alias": "aries",
+      "group": "Symbols",
+      "subgroup": "zodiac",
+      "codepoints": [
+        "2648"
+      ]
+    },
+    {
+      "emoji": "♉",
+      "name": "Taurus",
+      "alias": "taurus",
+      "group": "Symbols",
+      "subgroup": "zodiac",
+      "codepoints": [
+        "2649"
+      ]
+    },
+    {
+      "emoji": "♊",
+      "name": "Gemini",
+      "alias": "gemini",
+      "group": "Symbols",
+      "subgroup": "zodiac",
+      "codepoints": [
+        "264A"
+      ]
+    },
+    {
+      "emoji": "♋",
+      "name": "Cancer",
+      "alias": "cancer",
+      "group": "Symbols",
+      "subgroup": "zodiac",
+      "codepoints": [
+        "264B"
+      ]
+    },
+    {
+      "emoji": "♌",
+      "name": "Leo",
+      "alias": "leo",
+      "group": "Symbols",
+      "subgroup": "zodiac",
+      "codepoints": [
+        "264C"
+      ]
+    },
+    {
+      "emoji": "♍",
+      "name": "Virgo",
+      "alias": "virgo",
+      "group": "Symbols",
+      "subgroup": "zodiac",
+      "codepoints": [
+        "264D"
+      ]
+    },
+    {
+      "emoji": "♎",
+      "name": "Libra",
+      "alias": "libra",
+      "group": "Symbols",
+      "subgroup": "zodiac",
+      "codepoints": [
+        "264E"
+      ]
+    },
+    {
+      "emoji": "♏",
+      "name": "Scorpio",
+      "alias": "scorpio",
+      "group": "Symbols",
+      "subgroup": "zodiac",
+      "codepoints": [
+        "264F"
+      ]
+    },
+    {
+      "emoji": "♐",
+      "name": "Sagittarius",
+      "alias": "sagittarius",
+      "group": "Symbols",
+      "subgroup": "zodiac",
+      "codepoints": [
+        "2650"
+      ]
+    },
+    {
+      "emoji": "♑",
+      "name": "Capricorn",
+      "alias": "capricorn",
+      "group": "Symbols",
+      "subgroup": "zodiac",
+      "codepoints": [
+        "2651"
+      ]
+    },
+    {
+      "emoji": "♒",
+      "name": "Aquarius",
+      "alias": "aquarius",
+      "group": "Symbols",
+      "subgroup": "zodiac",
+      "codepoints": [
+        "2652"
+      ]
+    },
+    {
+      "emoji": "♓",
+      "name": "Pisces",
+      "alias": "pisces",
+      "group": "Symbols",
+      "subgroup": "zodiac",
+      "codepoints": [
+        "2653"
+      ]
+    },
+    {
+      "emoji": "⛎",
+      "name": "Ophiuchus",
+      "alias": "ophiuchus",
+      "group": "Symbols",
+      "subgroup": "zodiac",
+      "codepoints": [
+        "26CE"
+      ]
+    },
+    {
+      "emoji": "🔀",
+      "name": "shuffle tracks button",
+      "alias": "shuffle_tracks_button",
+      "group": "Symbols",
+      "subgroup": "av-symbol",
+      "codepoints": [
+        "1F500"
+      ]
+    },
+    {
+      "emoji": "🔁",
+      "name": "repeat button",
+      "alias": "repeat_button",
+      "group": "Symbols",
+      "subgroup": "av-symbol",
+      "codepoints": [
+        "1F501"
+      ]
+    },
+    {
+      "emoji": "🔂",
+      "name": "repeat single button",
+      "alias": "repeat_single_button",
+      "group": "Symbols",
+      "subgroup": "av-symbol",
+      "codepoints": [
+        "1F502"
+      ]
+    },
+    {
+      "emoji": "▶️",
+      "name": "play button",
+      "alias": "play_button",
+      "group": "Symbols",
+      "subgroup": "av-symbol",
+      "codepoints": [
+        "25B6",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "⏩",
+      "name": "fast-forward button",
+      "alias": "fast_forward_button",
+      "group": "Symbols",
+      "subgroup": "av-symbol",
+      "codepoints": [
+        "23E9"
+      ]
+    },
+    {
+      "emoji": "⏭️",
+      "name": "next track button",
+      "alias": "next_track_button",
+      "group": "Symbols",
+      "subgroup": "av-symbol",
+      "codepoints": [
+        "23ED",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "⏯️",
+      "name": "play or pause button",
+      "alias": "play_or_pause_button",
+      "group": "Symbols",
+      "subgroup": "av-symbol",
+      "codepoints": [
+        "23EF",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "◀️",
+      "name": "reverse button",
+      "alias": "reverse_button",
+      "group": "Symbols",
+      "subgroup": "av-symbol",
+      "codepoints": [
+        "25C0",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "⏪",
+      "name": "fast reverse button",
+      "alias": "fast_reverse_button",
+      "group": "Symbols",
+      "subgroup": "av-symbol",
+      "codepoints": [
+        "23EA"
+      ]
+    },
+    {
+      "emoji": "⏮️",
+      "name": "last track button",
+      "alias": "last_track_button",
+      "group": "Symbols",
+      "subgroup": "av-symbol",
+      "codepoints": [
+        "23EE",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🔼",
+      "name": "upwards button",
+      "alias": "upwards_button",
+      "group": "Symbols",
+      "subgroup": "av-symbol",
+      "codepoints": [
+        "1F53C"
+      ]
+    },
+    {
+      "emoji": "⏫",
+      "name": "fast up button",
+      "alias": "fast_up_button",
+      "group": "Symbols",
+      "subgroup": "av-symbol",
+      "codepoints": [
+        "23EB"
+      ]
+    },
+    {
+      "emoji": "🔽",
+      "name": "downwards button",
+      "alias": "downwards_button",
+      "group": "Symbols",
+      "subgroup": "av-symbol",
+      "codepoints": [
+        "1F53D"
+      ]
+    },
+    {
+      "emoji": "⏬",
+      "name": "fast down button",
+      "alias": "fast_down_button",
+      "group": "Symbols",
+      "subgroup": "av-symbol",
+      "codepoints": [
+        "23EC"
+      ]
+    },
+    {
+      "emoji": "⏸️",
+      "name": "pause button",
+      "alias": "pause_button",
+      "group": "Symbols",
+      "subgroup": "av-symbol",
+      "codepoints": [
+        "23F8",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "⏹️",
+      "name": "stop button",
+      "alias": "stop_button",
+      "group": "Symbols",
+      "subgroup": "av-symbol",
+      "codepoints": [
+        "23F9",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "⏺️",
+      "name": "record button",
+      "alias": "record_button",
+      "group": "Symbols",
+      "subgroup": "av-symbol",
+      "codepoints": [
+        "23FA",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "⏏️",
+      "name": "eject button",
+      "alias": "eject_button",
+      "group": "Symbols",
+      "subgroup": "av-symbol",
+      "codepoints": [
+        "23CF",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🎦",
+      "name": "cinema",
+      "alias": "cinema",
+      "group": "Symbols",
+      "subgroup": "av-symbol",
+      "codepoints": [
+        "1F3A6"
+      ]
+    },
+    {
+      "emoji": "🔅",
+      "name": "dim button",
+      "alias": "dim_button",
+      "group": "Symbols",
+      "subgroup": "av-symbol",
+      "codepoints": [
+        "1F505"
+      ]
+    },
+    {
+      "emoji": "🔆",
+      "name": "bright button",
+      "alias": "bright_button",
+      "group": "Symbols",
+      "subgroup": "av-symbol",
+      "codepoints": [
+        "1F506"
+      ]
+    },
+    {
+      "emoji": "📶",
+      "name": "antenna bars",
+      "alias": "antenna_bars",
+      "group": "Symbols",
+      "subgroup": "av-symbol",
+      "codepoints": [
+        "1F4F6"
+      ]
+    },
+    {
+      "emoji": "🛜",
+      "name": "wireless",
+      "alias": "wireless",
+      "group": "Symbols",
+      "subgroup": "av-symbol",
+      "codepoints": [
+        "1F6DC"
+      ]
+    },
+    {
+      "emoji": "📳",
+      "name": "vibration mode",
+      "alias": "vibration_mode",
+      "group": "Symbols",
+      "subgroup": "av-symbol",
+      "codepoints": [
+        "1F4F3"
+      ]
+    },
+    {
+      "emoji": "📴",
+      "name": "mobile phone off",
+      "alias": "mobile_phone_off",
+      "group": "Symbols",
+      "subgroup": "av-symbol",
+      "codepoints": [
+        "1F4F4"
+      ]
+    },
+    {
+      "emoji": "♀️",
+      "name": "female sign",
+      "alias": "female_sign",
+      "group": "Symbols",
+      "subgroup": "gender",
+      "codepoints": [
+        "2640",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "♂️",
+      "name": "male sign",
+      "alias": "male_sign",
+      "group": "Symbols",
+      "subgroup": "gender",
+      "codepoints": [
+        "2642",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "⚧️",
+      "name": "transgender symbol",
+      "alias": "transgender_symbol",
+      "group": "Symbols",
+      "subgroup": "gender",
+      "codepoints": [
+        "26A7",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "✖️",
+      "name": "multiply",
+      "alias": "multiply",
+      "group": "Symbols",
+      "subgroup": "math",
+      "codepoints": [
+        "2716",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "➕",
+      "name": "plus",
+      "alias": "plus",
+      "group": "Symbols",
+      "subgroup": "math",
+      "codepoints": [
+        "2795"
+      ]
+    },
+    {
+      "emoji": "➖",
+      "name": "minus",
+      "alias": "minus",
+      "group": "Symbols",
+      "subgroup": "math",
+      "codepoints": [
+        "2796"
+      ]
+    },
+    {
+      "emoji": "➗",
+      "name": "divide",
+      "alias": "divide",
+      "group": "Symbols",
+      "subgroup": "math",
+      "codepoints": [
+        "2797"
+      ]
+    },
+    {
+      "emoji": "🟰",
+      "name": "heavy equals sign",
+      "alias": "heavy_equals_sign",
+      "group": "Symbols",
+      "subgroup": "math",
+      "codepoints": [
+        "1F7F0"
+      ]
+    },
+    {
+      "emoji": "♾️",
+      "name": "infinity",
+      "alias": "infinity",
+      "group": "Symbols",
+      "subgroup": "math",
+      "codepoints": [
+        "267E",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "‼️",
+      "name": "double exclamation mark",
+      "alias": "double_exclamation_mark",
+      "group": "Symbols",
+      "subgroup": "punctuation",
+      "codepoints": [
+        "203C",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "⁉️",
+      "name": "exclamation question mark",
+      "alias": "exclamation_question_mark",
+      "group": "Symbols",
+      "subgroup": "punctuation",
+      "codepoints": [
+        "2049",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "❓",
+      "name": "red question mark",
+      "alias": "red_question_mark",
+      "group": "Symbols",
+      "subgroup": "punctuation",
+      "codepoints": [
+        "2753"
+      ]
+    },
+    {
+      "emoji": "❔",
+      "name": "white question mark",
+      "alias": "white_question_mark",
+      "group": "Symbols",
+      "subgroup": "punctuation",
+      "codepoints": [
+        "2754"
+      ]
+    },
+    {
+      "emoji": "❕",
+      "name": "white exclamation mark",
+      "alias": "white_exclamation_mark",
+      "group": "Symbols",
+      "subgroup": "punctuation",
+      "codepoints": [
+        "2755"
+      ]
+    },
+    {
+      "emoji": "❗",
+      "name": "red exclamation mark",
+      "alias": "red_exclamation_mark",
+      "group": "Symbols",
+      "subgroup": "punctuation",
+      "codepoints": [
+        "2757"
+      ]
+    },
+    {
+      "emoji": "〰️",
+      "name": "wavy dash",
+      "alias": "wavy_dash",
+      "group": "Symbols",
+      "subgroup": "punctuation",
+      "codepoints": [
+        "3030",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "💱",
+      "name": "currency exchange",
+      "alias": "currency_exchange",
+      "group": "Symbols",
+      "subgroup": "currency",
+      "codepoints": [
+        "1F4B1"
+      ]
+    },
+    {
+      "emoji": "💲",
+      "name": "heavy dollar sign",
+      "alias": "heavy_dollar_sign",
+      "group": "Symbols",
+      "subgroup": "currency",
+      "codepoints": [
+        "1F4B2"
+      ]
+    },
+    {
+      "emoji": "⚕️",
+      "name": "medical symbol",
+      "alias": "medical_symbol",
+      "group": "Symbols",
+      "subgroup": "other-symbol",
+      "codepoints": [
+        "2695",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "♻️",
+      "name": "recycling symbol",
+      "alias": "recycling_symbol",
+      "group": "Symbols",
+      "subgroup": "other-symbol",
+      "codepoints": [
+        "267B",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "⚜️",
+      "name": "fleur-de-lis",
+      "alias": "fleur_de_lis",
+      "group": "Symbols",
+      "subgroup": "other-symbol",
+      "codepoints": [
+        "269C",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🔱",
+      "name": "trident emblem",
+      "alias": "trident_emblem",
+      "group": "Symbols",
+      "subgroup": "other-symbol",
+      "codepoints": [
+        "1F531"
+      ]
+    },
+    {
+      "emoji": "📛",
+      "name": "name badge",
+      "alias": "name_badge",
+      "group": "Symbols",
+      "subgroup": "other-symbol",
+      "codepoints": [
+        "1F4DB"
+      ]
+    },
+    {
+      "emoji": "🔰",
+      "name": "Japanese symbol for beginner",
+      "alias": "japanese_symbol_for_beginner",
+      "group": "Symbols",
+      "subgroup": "other-symbol",
+      "codepoints": [
+        "1F530"
+      ]
+    },
+    {
+      "emoji": "⭕",
+      "name": "hollow red circle",
+      "alias": "hollow_red_circle",
+      "group": "Symbols",
+      "subgroup": "other-symbol",
+      "codepoints": [
+        "2B55"
+      ]
+    },
+    {
+      "emoji": "✅",
+      "name": "check mark button",
+      "alias": "check_mark_button",
+      "group": "Symbols",
+      "subgroup": "other-symbol",
+      "codepoints": [
+        "2705"
+      ]
+    },
+    {
+      "emoji": "☑️",
+      "name": "check box with check",
+      "alias": "check_box_with_check",
+      "group": "Symbols",
+      "subgroup": "other-symbol",
+      "codepoints": [
+        "2611",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "✔️",
+      "name": "check mark",
+      "alias": "check_mark",
+      "group": "Symbols",
+      "subgroup": "other-symbol",
+      "codepoints": [
+        "2714",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "❌",
+      "name": "cross mark",
+      "alias": "cross_mark",
+      "group": "Symbols",
+      "subgroup": "other-symbol",
+      "codepoints": [
+        "274C"
+      ]
+    },
+    {
+      "emoji": "❎",
+      "name": "cross mark button",
+      "alias": "cross_mark_button",
+      "group": "Symbols",
+      "subgroup": "other-symbol",
+      "codepoints": [
+        "274E"
+      ]
+    },
+    {
+      "emoji": "➰",
+      "name": "curly loop",
+      "alias": "curly_loop",
+      "group": "Symbols",
+      "subgroup": "other-symbol",
+      "codepoints": [
+        "27B0"
+      ]
+    },
+    {
+      "emoji": "➿",
+      "name": "double curly loop",
+      "alias": "double_curly_loop",
+      "group": "Symbols",
+      "subgroup": "other-symbol",
+      "codepoints": [
+        "27BF"
+      ]
+    },
+    {
+      "emoji": "〽️",
+      "name": "part alternation mark",
+      "alias": "part_alternation_mark",
+      "group": "Symbols",
+      "subgroup": "other-symbol",
+      "codepoints": [
+        "303D",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "✳️",
+      "name": "eight-spoked asterisk",
+      "alias": "eight_spoked_asterisk",
+      "group": "Symbols",
+      "subgroup": "other-symbol",
+      "codepoints": [
+        "2733",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "✴️",
+      "name": "eight-pointed star",
+      "alias": "eight_pointed_star",
+      "group": "Symbols",
+      "subgroup": "other-symbol",
+      "codepoints": [
+        "2734",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "❇️",
+      "name": "sparkle",
+      "alias": "sparkle",
+      "group": "Symbols",
+      "subgroup": "other-symbol",
+      "codepoints": [
+        "2747",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "©️",
+      "name": "copyright",
+      "alias": "copyright",
+      "group": "Symbols",
+      "subgroup": "other-symbol",
+      "codepoints": [
+        "00A9",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "®️",
+      "name": "registered",
+      "alias": "registered",
+      "group": "Symbols",
+      "subgroup": "other-symbol",
+      "codepoints": [
+        "00AE",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "™️",
+      "name": "trade mark",
+      "alias": "trade_mark",
+      "group": "Symbols",
+      "subgroup": "other-symbol",
+      "codepoints": [
+        "2122",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🫟",
+      "name": "splatter",
+      "alias": "splatter",
+      "group": "Symbols",
+      "subgroup": "other-symbol",
+      "codepoints": [
+        "1FADF"
+      ]
+    },
+    {
+      "emoji": "#️⃣",
+      "name": "keycap: #",
+      "alias": "keycap",
+      "group": "Symbols",
+      "subgroup": "keycap",
+      "codepoints": [
+        "0023",
+        "FE0F",
+        "20E3"
+      ]
+    },
+    {
+      "emoji": "*️⃣",
+      "name": "keycap: *",
+      "alias": "keycap_2",
+      "group": "Symbols",
+      "subgroup": "keycap",
+      "codepoints": [
+        "002A",
+        "FE0F",
+        "20E3"
+      ]
+    },
+    {
+      "emoji": "0️⃣",
+      "name": "keycap: 0",
+      "alias": "keycap_0",
+      "group": "Symbols",
+      "subgroup": "keycap",
+      "codepoints": [
+        "0030",
+        "FE0F",
+        "20E3"
+      ]
+    },
+    {
+      "emoji": "1️⃣",
+      "name": "keycap: 1",
+      "alias": "keycap_1",
+      "group": "Symbols",
+      "subgroup": "keycap",
+      "codepoints": [
+        "0031",
+        "FE0F",
+        "20E3"
+      ]
+    },
+    {
+      "emoji": "2️⃣",
+      "name": "keycap: 2",
+      "alias": "keycap_2",
+      "group": "Symbols",
+      "subgroup": "keycap",
+      "codepoints": [
+        "0032",
+        "FE0F",
+        "20E3"
+      ]
+    },
+    {
+      "emoji": "3️⃣",
+      "name": "keycap: 3",
+      "alias": "keycap_3",
+      "group": "Symbols",
+      "subgroup": "keycap",
+      "codepoints": [
+        "0033",
+        "FE0F",
+        "20E3"
+      ]
+    },
+    {
+      "emoji": "4️⃣",
+      "name": "keycap: 4",
+      "alias": "keycap_4",
+      "group": "Symbols",
+      "subgroup": "keycap",
+      "codepoints": [
+        "0034",
+        "FE0F",
+        "20E3"
+      ]
+    },
+    {
+      "emoji": "5️⃣",
+      "name": "keycap: 5",
+      "alias": "keycap_5",
+      "group": "Symbols",
+      "subgroup": "keycap",
+      "codepoints": [
+        "0035",
+        "FE0F",
+        "20E3"
+      ]
+    },
+    {
+      "emoji": "6️⃣",
+      "name": "keycap: 6",
+      "alias": "keycap_6",
+      "group": "Symbols",
+      "subgroup": "keycap",
+      "codepoints": [
+        "0036",
+        "FE0F",
+        "20E3"
+      ]
+    },
+    {
+      "emoji": "7️⃣",
+      "name": "keycap: 7",
+      "alias": "keycap_7",
+      "group": "Symbols",
+      "subgroup": "keycap",
+      "codepoints": [
+        "0037",
+        "FE0F",
+        "20E3"
+      ]
+    },
+    {
+      "emoji": "8️⃣",
+      "name": "keycap: 8",
+      "alias": "keycap_8",
+      "group": "Symbols",
+      "subgroup": "keycap",
+      "codepoints": [
+        "0038",
+        "FE0F",
+        "20E3"
+      ]
+    },
+    {
+      "emoji": "9️⃣",
+      "name": "keycap: 9",
+      "alias": "keycap_9",
+      "group": "Symbols",
+      "subgroup": "keycap",
+      "codepoints": [
+        "0039",
+        "FE0F",
+        "20E3"
+      ]
+    },
+    {
+      "emoji": "🔟",
+      "name": "keycap: 10",
+      "alias": "keycap_10",
+      "group": "Symbols",
+      "subgroup": "keycap",
+      "codepoints": [
+        "1F51F"
+      ]
+    },
+    {
+      "emoji": "🔠",
+      "name": "input latin uppercase",
+      "alias": "input_latin_uppercase",
+      "group": "Symbols",
+      "subgroup": "alphanum",
+      "codepoints": [
+        "1F520"
+      ]
+    },
+    {
+      "emoji": "🔡",
+      "name": "input latin lowercase",
+      "alias": "input_latin_lowercase",
+      "group": "Symbols",
+      "subgroup": "alphanum",
+      "codepoints": [
+        "1F521"
+      ]
+    },
+    {
+      "emoji": "🔢",
+      "name": "input numbers",
+      "alias": "input_numbers",
+      "group": "Symbols",
+      "subgroup": "alphanum",
+      "codepoints": [
+        "1F522"
+      ]
+    },
+    {
+      "emoji": "🔣",
+      "name": "input symbols",
+      "alias": "input_symbols",
+      "group": "Symbols",
+      "subgroup": "alphanum",
+      "codepoints": [
+        "1F523"
+      ]
+    },
+    {
+      "emoji": "🔤",
+      "name": "input latin letters",
+      "alias": "input_latin_letters",
+      "group": "Symbols",
+      "subgroup": "alphanum",
+      "codepoints": [
+        "1F524"
+      ]
+    },
+    {
+      "emoji": "🅰️",
+      "name": "A button (blood type)",
+      "alias": "a_button_blood_type",
+      "group": "Symbols",
+      "subgroup": "alphanum",
+      "codepoints": [
+        "1F170",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🆎",
+      "name": "AB button (blood type)",
+      "alias": "ab_button_blood_type",
+      "group": "Symbols",
+      "subgroup": "alphanum",
+      "codepoints": [
+        "1F18E"
+      ]
+    },
+    {
+      "emoji": "🅱️",
+      "name": "B button (blood type)",
+      "alias": "b_button_blood_type",
+      "group": "Symbols",
+      "subgroup": "alphanum",
+      "codepoints": [
+        "1F171",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🆑",
+      "name": "CL button",
+      "alias": "cl_button",
+      "group": "Symbols",
+      "subgroup": "alphanum",
+      "codepoints": [
+        "1F191"
+      ]
+    },
+    {
+      "emoji": "🆒",
+      "name": "COOL button",
+      "alias": "cool_button",
+      "group": "Symbols",
+      "subgroup": "alphanum",
+      "codepoints": [
+        "1F192"
+      ]
+    },
+    {
+      "emoji": "🆓",
+      "name": "FREE button",
+      "alias": "free_button",
+      "group": "Symbols",
+      "subgroup": "alphanum",
+      "codepoints": [
+        "1F193"
+      ]
+    },
+    {
+      "emoji": "ℹ️",
+      "name": "information",
+      "alias": "information",
+      "group": "Symbols",
+      "subgroup": "alphanum",
+      "codepoints": [
+        "2139",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🆔",
+      "name": "ID button",
+      "alias": "id_button",
+      "group": "Symbols",
+      "subgroup": "alphanum",
+      "codepoints": [
+        "1F194"
+      ]
+    },
+    {
+      "emoji": "Ⓜ️",
+      "name": "circled M",
+      "alias": "circled_m",
+      "group": "Symbols",
+      "subgroup": "alphanum",
+      "codepoints": [
+        "24C2",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🆕",
+      "name": "NEW button",
+      "alias": "new_button",
+      "group": "Symbols",
+      "subgroup": "alphanum",
+      "codepoints": [
+        "1F195"
+      ]
+    },
+    {
+      "emoji": "🆖",
+      "name": "NG button",
+      "alias": "ng_button",
+      "group": "Symbols",
+      "subgroup": "alphanum",
+      "codepoints": [
+        "1F196"
+      ]
+    },
+    {
+      "emoji": "🅾️",
+      "name": "O button (blood type)",
+      "alias": "o_button_blood_type",
+      "group": "Symbols",
+      "subgroup": "alphanum",
+      "codepoints": [
+        "1F17E",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🆗",
+      "name": "OK button",
+      "alias": "ok_button",
+      "group": "Symbols",
+      "subgroup": "alphanum",
+      "codepoints": [
+        "1F197"
+      ]
+    },
+    {
+      "emoji": "🅿️",
+      "name": "P button",
+      "alias": "p_button",
+      "group": "Symbols",
+      "subgroup": "alphanum",
+      "codepoints": [
+        "1F17F",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🆘",
+      "name": "SOS button",
+      "alias": "sos_button",
+      "group": "Symbols",
+      "subgroup": "alphanum",
+      "codepoints": [
+        "1F198"
+      ]
+    },
+    {
+      "emoji": "🆙",
+      "name": "UP! button",
+      "alias": "up_button",
+      "group": "Symbols",
+      "subgroup": "alphanum",
+      "codepoints": [
+        "1F199"
+      ]
+    },
+    {
+      "emoji": "🆚",
+      "name": "VS button",
+      "alias": "vs_button",
+      "group": "Symbols",
+      "subgroup": "alphanum",
+      "codepoints": [
+        "1F19A"
+      ]
+    },
+    {
+      "emoji": "🈁",
+      "name": "Japanese “here” button",
+      "alias": "japanese_here_button",
+      "group": "Symbols",
+      "subgroup": "alphanum",
+      "codepoints": [
+        "1F201"
+      ]
+    },
+    {
+      "emoji": "🈂️",
+      "name": "Japanese “service charge” button",
+      "alias": "japanese_service_charge_button",
+      "group": "Symbols",
+      "subgroup": "alphanum",
+      "codepoints": [
+        "1F202",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🈷️",
+      "name": "Japanese “monthly amount” button",
+      "alias": "japanese_monthly_amount_button",
+      "group": "Symbols",
+      "subgroup": "alphanum",
+      "codepoints": [
+        "1F237",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🈶",
+      "name": "Japanese “not free of charge” button",
+      "alias": "japanese_not_free_of_charge_button",
+      "group": "Symbols",
+      "subgroup": "alphanum",
+      "codepoints": [
+        "1F236"
+      ]
+    },
+    {
+      "emoji": "🈯",
+      "name": "Japanese “reserved” button",
+      "alias": "japanese_reserved_button",
+      "group": "Symbols",
+      "subgroup": "alphanum",
+      "codepoints": [
+        "1F22F"
+      ]
+    },
+    {
+      "emoji": "🉐",
+      "name": "Japanese “bargain” button",
+      "alias": "japanese_bargain_button",
+      "group": "Symbols",
+      "subgroup": "alphanum",
+      "codepoints": [
+        "1F250"
+      ]
+    },
+    {
+      "emoji": "🈹",
+      "name": "Japanese “discount” button",
+      "alias": "japanese_discount_button",
+      "group": "Symbols",
+      "subgroup": "alphanum",
+      "codepoints": [
+        "1F239"
+      ]
+    },
+    {
+      "emoji": "🈚",
+      "name": "Japanese “free of charge” button",
+      "alias": "japanese_free_of_charge_button",
+      "group": "Symbols",
+      "subgroup": "alphanum",
+      "codepoints": [
+        "1F21A"
+      ]
+    },
+    {
+      "emoji": "🈲",
+      "name": "Japanese “prohibited” button",
+      "alias": "japanese_prohibited_button",
+      "group": "Symbols",
+      "subgroup": "alphanum",
+      "codepoints": [
+        "1F232"
+      ]
+    },
+    {
+      "emoji": "🉑",
+      "name": "Japanese “acceptable” button",
+      "alias": "japanese_acceptable_button",
+      "group": "Symbols",
+      "subgroup": "alphanum",
+      "codepoints": [
+        "1F251"
+      ]
+    },
+    {
+      "emoji": "🈸",
+      "name": "Japanese “application” button",
+      "alias": "japanese_application_button",
+      "group": "Symbols",
+      "subgroup": "alphanum",
+      "codepoints": [
+        "1F238"
+      ]
+    },
+    {
+      "emoji": "🈴",
+      "name": "Japanese “passing grade” button",
+      "alias": "japanese_passing_grade_button",
+      "group": "Symbols",
+      "subgroup": "alphanum",
+      "codepoints": [
+        "1F234"
+      ]
+    },
+    {
+      "emoji": "🈳",
+      "name": "Japanese “vacancy” button",
+      "alias": "japanese_vacancy_button",
+      "group": "Symbols",
+      "subgroup": "alphanum",
+      "codepoints": [
+        "1F233"
+      ]
+    },
+    {
+      "emoji": "㊗️",
+      "name": "Japanese “congratulations” button",
+      "alias": "japanese_congratulations_button",
+      "group": "Symbols",
+      "subgroup": "alphanum",
+      "codepoints": [
+        "3297",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "㊙️",
+      "name": "Japanese “secret” button",
+      "alias": "japanese_secret_button",
+      "group": "Symbols",
+      "subgroup": "alphanum",
+      "codepoints": [
+        "3299",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🈺",
+      "name": "Japanese “open for business” button",
+      "alias": "japanese_open_for_business_button",
+      "group": "Symbols",
+      "subgroup": "alphanum",
+      "codepoints": [
+        "1F23A"
+      ]
+    },
+    {
+      "emoji": "🈵",
+      "name": "Japanese “no vacancy” button",
+      "alias": "japanese_no_vacancy_button",
+      "group": "Symbols",
+      "subgroup": "alphanum",
+      "codepoints": [
+        "1F235"
+      ]
+    },
+    {
+      "emoji": "🔴",
+      "name": "red circle",
+      "alias": "red_circle",
+      "group": "Symbols",
+      "subgroup": "geometric",
+      "codepoints": [
+        "1F534"
+      ]
+    },
+    {
+      "emoji": "🟠",
+      "name": "orange circle",
+      "alias": "orange_circle",
+      "group": "Symbols",
+      "subgroup": "geometric",
+      "codepoints": [
+        "1F7E0"
+      ]
+    },
+    {
+      "emoji": "🟡",
+      "name": "yellow circle",
+      "alias": "yellow_circle",
+      "group": "Symbols",
+      "subgroup": "geometric",
+      "codepoints": [
+        "1F7E1"
+      ]
+    },
+    {
+      "emoji": "🟢",
+      "name": "green circle",
+      "alias": "green_circle",
+      "group": "Symbols",
+      "subgroup": "geometric",
+      "codepoints": [
+        "1F7E2"
+      ]
+    },
+    {
+      "emoji": "🔵",
+      "name": "blue circle",
+      "alias": "blue_circle",
+      "group": "Symbols",
+      "subgroup": "geometric",
+      "codepoints": [
+        "1F535"
+      ]
+    },
+    {
+      "emoji": "🟣",
+      "name": "purple circle",
+      "alias": "purple_circle",
+      "group": "Symbols",
+      "subgroup": "geometric",
+      "codepoints": [
+        "1F7E3"
+      ]
+    },
+    {
+      "emoji": "🟤",
+      "name": "brown circle",
+      "alias": "brown_circle",
+      "group": "Symbols",
+      "subgroup": "geometric",
+      "codepoints": [
+        "1F7E4"
+      ]
+    },
+    {
+      "emoji": "⚫",
+      "name": "black circle",
+      "alias": "black_circle",
+      "group": "Symbols",
+      "subgroup": "geometric",
+      "codepoints": [
+        "26AB"
+      ]
+    },
+    {
+      "emoji": "⚪",
+      "name": "white circle",
+      "alias": "white_circle",
+      "group": "Symbols",
+      "subgroup": "geometric",
+      "codepoints": [
+        "26AA"
+      ]
+    },
+    {
+      "emoji": "🟥",
+      "name": "red square",
+      "alias": "red_square",
+      "group": "Symbols",
+      "subgroup": "geometric",
+      "codepoints": [
+        "1F7E5"
+      ]
+    },
+    {
+      "emoji": "🟧",
+      "name": "orange square",
+      "alias": "orange_square",
+      "group": "Symbols",
+      "subgroup": "geometric",
+      "codepoints": [
+        "1F7E7"
+      ]
+    },
+    {
+      "emoji": "🟨",
+      "name": "yellow square",
+      "alias": "yellow_square",
+      "group": "Symbols",
+      "subgroup": "geometric",
+      "codepoints": [
+        "1F7E8"
+      ]
+    },
+    {
+      "emoji": "🟩",
+      "name": "green square",
+      "alias": "green_square",
+      "group": "Symbols",
+      "subgroup": "geometric",
+      "codepoints": [
+        "1F7E9"
+      ]
+    },
+    {
+      "emoji": "🟦",
+      "name": "blue square",
+      "alias": "blue_square",
+      "group": "Symbols",
+      "subgroup": "geometric",
+      "codepoints": [
+        "1F7E6"
+      ]
+    },
+    {
+      "emoji": "🟪",
+      "name": "purple square",
+      "alias": "purple_square",
+      "group": "Symbols",
+      "subgroup": "geometric",
+      "codepoints": [
+        "1F7EA"
+      ]
+    },
+    {
+      "emoji": "🟫",
+      "name": "brown square",
+      "alias": "brown_square",
+      "group": "Symbols",
+      "subgroup": "geometric",
+      "codepoints": [
+        "1F7EB"
+      ]
+    },
+    {
+      "emoji": "⬛",
+      "name": "black large square",
+      "alias": "black_large_square",
+      "group": "Symbols",
+      "subgroup": "geometric",
+      "codepoints": [
+        "2B1B"
+      ]
+    },
+    {
+      "emoji": "⬜",
+      "name": "white large square",
+      "alias": "white_large_square",
+      "group": "Symbols",
+      "subgroup": "geometric",
+      "codepoints": [
+        "2B1C"
+      ]
+    },
+    {
+      "emoji": "◼️",
+      "name": "black medium square",
+      "alias": "black_medium_square",
+      "group": "Symbols",
+      "subgroup": "geometric",
+      "codepoints": [
+        "25FC",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "◻️",
+      "name": "white medium square",
+      "alias": "white_medium_square",
+      "group": "Symbols",
+      "subgroup": "geometric",
+      "codepoints": [
+        "25FB",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "◾",
+      "name": "black medium-small square",
+      "alias": "black_medium_small_square",
+      "group": "Symbols",
+      "subgroup": "geometric",
+      "codepoints": [
+        "25FE"
+      ]
+    },
+    {
+      "emoji": "◽",
+      "name": "white medium-small square",
+      "alias": "white_medium_small_square",
+      "group": "Symbols",
+      "subgroup": "geometric",
+      "codepoints": [
+        "25FD"
+      ]
+    },
+    {
+      "emoji": "▪️",
+      "name": "black small square",
+      "alias": "black_small_square",
+      "group": "Symbols",
+      "subgroup": "geometric",
+      "codepoints": [
+        "25AA",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "▫️",
+      "name": "white small square",
+      "alias": "white_small_square",
+      "group": "Symbols",
+      "subgroup": "geometric",
+      "codepoints": [
+        "25AB",
+        "FE0F"
+      ]
+    },
+    {
+      "emoji": "🔶",
+      "name": "large orange diamond",
+      "alias": "large_orange_diamond",
+      "group": "Symbols",
+      "subgroup": "geometric",
+      "codepoints": [
+        "1F536"
+      ]
+    },
+    {
+      "emoji": "🔷",
+      "name": "large blue diamond",
+      "alias": "large_blue_diamond",
+      "group": "Symbols",
+      "subgroup": "geometric",
+      "codepoints": [
+        "1F537"
+      ]
+    },
+    {
+      "emoji": "🔸",
+      "name": "small orange diamond",
+      "alias": "small_orange_diamond",
+      "group": "Symbols",
+      "subgroup": "geometric",
+      "codepoints": [
+        "1F538"
+      ]
+    },
+    {
+      "emoji": "🔹",
+      "name": "small blue diamond",
+      "alias": "small_blue_diamond",
+      "group": "Symbols",
+      "subgroup": "geometric",
+      "codepoints": [
+        "1F539"
+      ]
+    },
+    {
+      "emoji": "🔺",
+      "name": "red triangle pointed up",
+      "alias": "red_triangle_pointed_up",
+      "group": "Symbols",
+      "subgroup": "geometric",
+      "codepoints": [
+        "1F53A"
+      ]
+    },
+    {
+      "emoji": "🔻",
+      "name": "red triangle pointed down",
+      "alias": "red_triangle_pointed_down",
+      "group": "Symbols",
+      "subgroup": "geometric",
+      "codepoints": [
+        "1F53B"
+      ]
+    },
+    {
+      "emoji": "💠",
+      "name": "diamond with a dot",
+      "alias": "diamond_with_a_dot",
+      "group": "Symbols",
+      "subgroup": "geometric",
+      "codepoints": [
+        "1F4A0"
+      ]
+    },
+    {
+      "emoji": "🔘",
+      "name": "radio button",
+      "alias": "radio_button",
+      "group": "Symbols",
+      "subgroup": "geometric",
+      "codepoints": [
+        "1F518"
+      ]
+    },
+    {
+      "emoji": "🔳",
+      "name": "white square button",
+      "alias": "white_square_button",
+      "group": "Symbols",
+      "subgroup": "geometric",
+      "codepoints": [
+        "1F533"
+      ]
+    },
+    {
+      "emoji": "🔲",
+      "name": "black square button",
+      "alias": "black_square_button",
+      "group": "Symbols",
+      "subgroup": "geometric",
+      "codepoints": [
+        "1F532"
+      ]
+    }
+  ]
+}
